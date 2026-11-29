@@ -1,0 +1,289 @@
+[
+  {
+    "title": "Kotlinでは型で縛られたのに、Swiftではどうなる。Optionalとguardにベテランが戸惑った話",
+    "summary": "連載『C言語育ちのベテランが、AI片手にKotlinとSwiftを学んだ記録』第5回 第2回で書いたKotlinのnull安全に続いて、今回はSwiftのOptionalです。結論を先に書くと、こういうことです。 Swiftにも「値があるかもしれない型」と「必ずある型」の区別があります。String と String? は別物で、ここはKotlinと同じです 違うのは「ない場合の扱い方」です。Kotlinが ?. と ?: で処理するのに対して、Swiftは if let と guard で「取り出してから使う」書き方が中心になります 一番の違いは guard です。条件を満たさない場合...",
+    "url": "https://zenn.dev/shinchi007/articles/456bd47b183fb5",
+    "published_at": "2026-11-28T20:04:48+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "Inkling 2 Miniの仕組み：中間層3周のループ型TransformerとローカルAI",
+    "summary": "日々の開発で得た知識を発信しながら、「あったら便利」「作ってみたい」と思ったアイデアを形にしています。 これまでに、グループ旅行アプリ Trip Supporter、スコア管理サービス PointPia、リアルタイム共有サービス JustNow などを開発しました。 さらに、刺繍やオリジナルキャラクターを中心としたアパレルブランド MAD TOMMY WITH... も運営しています。 開発したサービスや技術記事は chicchi.work で紹介しています。 結論（TL;DR） Thinking Machines Labは米国日付2026年11月20日、重みを公開したAI「Inklin...",
+    "url": "https://zenn.dev/sponge841841/articles/2026-11-21-inkling-2-mini-looped-transformer",
+    "published_at": "2026-11-28T18:19:41+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "機微情報を外部AIに送らないための、入力とAPIの設計",
+    "summary": "こんにちは、k-wadaです。 たとえば来店予約システムにAIを組み込むとき、僕が最初に決めたいのは、顧客に何を入力してもらうかです。予約変更が予約番号と希望日時で済むなら、変更理由を尋ねる必要はありません。「変更理由」という欄を一つ設けるだけで、顧客がそこに書いた病歴まで企業が預かることになります。 この記事で扱う設計方針は、業務に不要な機微情報は収集しない。外部AIとの連携は、送信内容に機微情報が含まれていないことを確認できた場合に限るというものです。 AIを使うかどうかにかかわらず、情報を受け取った時点で、誰が読めるのか、どこに記録が残るのかが問題になります。理由欄の内容が応対履歴...",
+    "url": "https://zenn.dev/legacytoolsdev/articles/0c328923130eec",
+    "published_at": "2026-11-28T17:15:00+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "さくらのAI Engine×さくらのVPSで構築する「動かし続ける」自律型ログ監視＆インシデント要約基盤",
+    "summary": "LLM APIを活用したプロトタイプ開発は容易になりましたが、実運用において「24時間365日安定して動かし続ける」フェーズでは以下の課題に直面します。 運用コストとレイテンシの予測不能性: サーバーレス構成のコールドスタートや、従量課金APIの無制限な呼び出しによるコストスパイク セキュリティ・データガバナンス: サーバーのシステムログや内部イベントを海外リージョンの外部APIへ送信することへの心理的・規程的ハードル プロセスの死活管理: ネットワーク瞬断やAPIタイムアウトでワーカープロセスが停止したまま放置されるリスク これらを解決するため、国内データセンター完結の さくらのAI ...",
+    "url": "https://zenn.dev/toma_engineer4/articles/1ee054086c2462",
+    "published_at": "2026-11-28T17:09:07+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "Claude Code スラッシュコマンド大全：組み込みコマンドと同梱スキルの全一覧（2026年11月版）",
+    "summary": "Claude Code に最初から入っているスラッシュコマンドを、公式ドキュメントのコマンド表をもとに一覧にしました。対象は v2.1.332（2026年11月28日時点）です。 コマンドは2種類に分かれます。 組み込みコマンド：CLI に実装された決まった処理を、そのまま実行します。 同梱スキル：中身は Claude に渡す指示文です。Claude がその指示を読み、ツールを使って作業します。自作のスキルと同じ仕組みで、一部は Claude が必要に応じて自動で呼びます。 並び順は、筆者が14か月間に実際に入力した回数の多い順です。一度も入力していないコマンドは、使う場面が多そうなもの...",
+    "url": "https://zenn.dev/yukito0616/articles/6b3d285a1565fa",
+    "published_at": "2026-11-28T16:26:58+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "M4 Mac mini (16GB) で 27B ローカルLLMを +57.4% 高速化・メモリ -90.1% 化したハイブリッド運用",
+    "summary": "本記事は SiliconBench の実測ベンチマークをもとに作成した Zenn ダイジェスト版です。詳細な測定環境・比較表・周辺設計を含む完全版は末尾のリンクから参照できます。 コーディングエージェントや日次収集パイプラインをすべてクラウド API だけで回し続けると、週間割り当ての早期枯渇や二重課金が起きやすくなります。 そこで行き着いた現実解が、**「大量の収集・JSON構造化抽出・初期分類を手元の M4 Mac mini (16GB) ローカル LLM（追加費用 ¥0）へ逃がし、最終統合と難問だけクラウド上位モデルへ渡すハイブリッド運用」**です。 対象機は最小構成の Apple...",
+    "url": "https://zenn.dev/auto_tool_lab/articles/m4-mac-mini-16gb-27b-llm-hybrid-tuning",
+    "published_at": "2026-11-28T15:53:26+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "Claude Code・OpenCode の API 費用を半減する実践構成（90% キャッシュ試算＆5時間制限の回避）",
+    "summary": "Claude Code や OpenCode、Codex CLI を実務リポジトリで毎日回していると、次の 2 つの課金の壁にぶつかります。 月額プラン（Pro $20 / Max $100〜$200）の「5 時間制限」と固定費：リファクタリングの佳境で 5 時間キャップに引っかかって作業が止まる一方、あまり使わない週でも固定費が発生し、単一ベンダーのモデルしか使えません。 汎用 API アグリゲーターの「手数料＋キャッシュミス問題」：コーディングエージェントは毎ターン、システムプロンプトやリポジトリ構造を再送するため、入力トークンの約 85%〜92% が Prompt Cache の読...",
+    "url": "https://zenn.dev/proxystacks/articles/e37b09a305606c",
+    "published_at": "2026-11-28T15:25:17+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "AIの性能が上がるほど歓喜し、そして絶望する",
+    "summary": "2026 年 11 月の Microsoft Ignite 2026 で、Microsoft は従来の Copilot in Office から Office in Copilot への転換を打ち出しました。Word や Excel、PowerPoint の脇に AI が控えるのではなく、Copilot の画面の中に Office の編集機能そのものが統合され、対話の横で文書や表計算、スライドをそのまま生成・共同編集できる形になったのです。 Microsoft Copilot 公式ブログ によれば、モデル選択をシステムに委ねる Auto ルーティングはすでに Copilot クエリの 9...",
+    "url": "https://zenn.dev/ogkj/articles/ai-blackbox-plain-text-and-humanity",
+    "published_at": "2026-11-28T15:20:59+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "他人の SKILL.md や MCP 設定を入れる前に見る4つの形と、正規表現では見えないもの",
+    "summary": "便利そうな SKILL.md を見つけて、フォルダに置く。MCP の設定例を README から写して、自分の設定に足す。すぐに終わる作業ですが、置いたものは「エージェントが従って動く文章」であり、手元で起動する型の MCP 設定なら「自分の端末で起動されるコマンド」でもあります。読まずに入れるのは、知らない人のシェルスクリプトを読まずに実行するのに近い行為です。 とはいえ、毎回すべてを精読するのは続きません。当方は、入れる前に「まず目が行くべき場所」を光らせる点検を使っています。この記事では、その点検が見ている4つの形を正規表現ごと載せ、見本の29行に実際にかけた結果（当たった12行・...",
+    "url": "https://zenn.dev/zeuslab/articles/8fa152e19e3edc",
+    "published_at": "2026-11-28T15:19:51+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "Cloudflare Radar実測データで見る日本のAIボット比率と個人VPS・ブログの無料防御メモ",
+    "summary": "本記事は SiliconBench で検証した Cloudflare Radar API v4（対象期間: 2026-10-31T14:00:00Z 〜 2026-11-28T14:00:00Z、直近 28 日間）の公開実測データをもとにした技術ダイジェストです。詳細なSVGグラフ・FAQを含む完全版は末尾のリンク先をご参照ください。 個人ブログや軽量 VPS のアクセスログに AI クローラーが増えたと感じる背景は、Cloudflare Radar の観測数値にもはっきり表れています。 特筆すべき点は以下の 3 つです。 日本（JP）の AI ボットシェアは ClaudeBot（13....",
+    "url": "https://zenn.dev/auto_tool_lab/articles/cloudflare-radar-jp-ai-bot-defense-2026",
+    "published_at": "2026-11-28T15:01:46+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "AIエージェント導入は1タスクから：小さく始めて広げる段階設計と、広げる判断の測り方",
+    "summary": "AIエージェントを導入するとき、最初から「この業務を全部任せよう」とすると失敗しやすいです。理由は単純で、任せ方の問題（指示の不足、確認の不足、戻し方の未整備）が、対象の広さに比例して一気に出るからです。問題が1つずつ出るなら直せますが、10個同時に出ると、どれが原因か分からなくなります。 私の運用では、導入は必ず1タスクから始めます。この記事では、その段階設計と、「次に広げてよいか」を判断する測り方を紹介します。 最初のタスクは、次の3条件を満たすものから選びます。 繰り返し発生する：毎日・毎週など、試行回数を稼げること。1回きりの仕事では、任せ方の改善が回りません 手順が文章にできる...",
+    "url": "https://zenn.dev/aletheia_jp/articles/1f0a5114711979",
+    "published_at": "2026-11-28T21:04:23+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "Lean と TLA+ の再調査: 形式手法はソフトウェア開発にどう役立ちそうか",
+    "summary": "最近、X で Lean や TLA+ を使ってソフトウェアのバグを見つけた、という投稿をよく見かけるようになりました。 私の形式手法に関する知識は、正直かなり心もとないものです。学生時代に、Prolog を書く機会があり、その流れで Coq（今は Rocq という名前に変わったそうです）の存在を知ってチュートリアルをやったくらいです。とはいえ、中身はほとんど覚えていません。社会人 2 年目くらいには、Amazon が分散システムの設計に TLA+ を活用しているという有名な論文（How Amazon Web Services Uses Formal Methods）を読んで本も手に取った...",
+    "url": "https://zenn.dev/shoyataguchi/articles/a5f99862f29e7f",
+    "published_at": "2026-11-28T16:51:38+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "Parallel の設定、効くものと効かないもの",
+    "summary": "シリーズ第 1 回（）では、同じ 10 クエリを Parallel と通常の Web 検索に投げ、候補の重なりが小さく、公式文書の発見では Parallel が安定することを確認した。 第 2 回の対象は、Parallel の検索に用意された制御項目（override settings）である。鮮度の下限、ドメインの絞り込み、抜粋量の制御といった指定が、ドキュメントに「ある」だけでなく実測で「効く」のかを確かめる。検証は 2026-11-28 に、キーなし接続と認証付き接続の二経路で行った。 要点は 3 つある。 override settings は認証経路専用だった。キーなし接続では...",
+    "url": "https://zenn.dev/mt_yutto/articles/a83ed85dcd6cd7",
+    "published_at": "2026-11-28T15:50:23+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "Parallel を使うと検索はどう変わる？10クエリで正面対決した結果",
+    "summary": "AI エージェントに Web 検索をさせる手段として Parallel Web Systems を使う場合と、使わずに通常の Web 検索で済ませる場合とで、結果はどれだけ違うのか。全 3 回で、同じ条件での実測をもとに切り分ける。第 1 回は正面対決として、同じクエリを両方に投げた結果の比較である。第 2 回では Parallel 側の検索の制御項目（override settings）が実際に効くかを実測し、第 3 回では深掘り手段と課金の使いどころを扱う。 効いたものだけでなく、効かなかったもの、確定できなかったものも含めて書く。設定や機能が「ある」ことと、実測で「効く」ことは別だ...",
+    "url": "https://zenn.dev/mt_yutto/articles/ba71f0ec87e0b2",
+    "published_at": "2026-11-28T15:29:36+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "RTX 3070 1枚で4B→9BのLLMルーターを実測して分かったこと",
+    "summary": "本記事は Zennfes Autumn 2026 日本マイクロソフト「私の考えるハイブリッドLLM～実践と構想～」の実践部門への応募記事です。 小さいモデルで先に解いて、怪しい回答だけ大きいモデルへ回すカスケード構成は、手元の GPU 1 枚でも本当に得をするのか。RTX 3070（VRAM 8GB）に Qwen3.5 の 4B と 9B を載せ、日本語の判定問題 80 件を実機で流して確かめました（延べ生成 1,075 回）。 先に今回の実測で分かった事実を 4 つにまとめます。 自己申告の確信度は使えない：4B は 80 件中 79 件で「確信度 100」を返し、誤答 50 件はすべ...",
+    "url": "https://zenn.dev/rozwer/articles/b7a825c224d497",
+    "published_at": "2026-11-28T14:58:48+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "grepの代わりに1クエリでコードを返す「codegraph」をalias解決と重複コードで検証した",
+    "summary": "colbymchenry/codegraph(MIT License)は、コーディングエージェント(Claude Code・Cursor・Codex CLIなど)向けに、ローカルのSQLiteに関数・クラスなどのシンボルと呼び出し/参照関係を事前インデックスし、MCP経由またはCLIで公開するツールである。本日時点でGitHub TrendingのTypeScript部門で+99star/日を記録していた。 「エージェントがgrep/Readを何度も繰り返す代わりに、1回のクエリで関連コードを取得できる」という主張を、自分のリポジトリ(本チャレンジのai-100daysリポジトリ自身、1...",
+    "url": "https://zenn.dev/matsushima_a/articles/day-060-codegraph-call-graph-for-agents",
+    "published_at": "2026-11-28T14:50:51+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "AIに店名を書かせない：実データの「番号」だけを選ばせて、おかしな応答は失敗として扱う",
+    "summary": "「ぶらりデートガチャ」は、出発駅と路線を選ぶと、ランダムに「何駅隣まで行くか」が決まり、着いた駅の周辺のグルメ・観光スポットをAIが紹介してくれる、Flutter製のアプリです。 AIに「この駅の周辺のおすすめの店を教えて」と頼むと、実在しない店名や、間違った住所が返ってくることがあります。デートの行き先を案内するアプリで、これは致命的です。この記事では、店名や住所をAIに書かせない作りにした話と、AIの応答がおかしかったときの扱いを書きます。 店や施設のデータは、外部のAPIから取ります。飲食店はホットペッパーグルメ、観光・レジャー施設はFoursquare Placesです。AI（C...",
+    "url": "https://zenn.dev/crs/articles/burari-01-ai-pick-index-guard",
+    "published_at": "2026-11-28T14:45:03+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "2026年11月29日 今日のQiitaトレンド記事をポッドキャストで聴こう！",
+    "summary": "前日夜の最新トレンド記事のAIポッドキャストを毎日朝7時に更新しています。\n通勤中などにながら聴きしよう！\n（Qiita投稿は通勤には間に合わないと思われますが）\nフィードバックとか助かりますのでください\n↓こちらから\n\n出典\n勉強しているのに成長しない？20代エンジニアが...",
+    "url": "https://qiita.com/ennagara128/items/439cd8e8637becfb34b9",
+    "published_at": "2026-11-29T01:48:26+00:00",
+    "source": "qiita_ai"
+  },
+  {
+    "title": "Antigravity CLI のカスタム agent が利用枠を 4 倍消費など、11/29 の AI ニュース",
+    "summary": "開発に関わる AI のニュースを毎朝まとめています。各項目の最後に出典へのリンクを付けています。\n\n2026年11月29日更新。今日は 3 本です。\n\n開発ツール・API\n\nAntigravity CLI、カスタム agent の Gemini 利用枠を 4 倍に設定...",
+    "url": "https://qiita.com/xdaily/items/0f5a2987a13aa82d9735",
+    "published_at": "2026-11-29T01:32:35+00:00",
+    "source": "qiita_ai"
+  },
+  {
+    "title": "社内サポートよりも、AI さんのほうが信頼できるようになりつつある",
+    "summary": "背景\n社内の VPN 接続しようとしたら、The client agent has encountered an error. と出て、繋げなくなったので、社内サポートに連絡して解決しようとしたときの話。\n翌週出張が控えてたので、解決しないとめっちゃ困る、という状況下での...",
+    "url": "https://qiita.com/baku2san/items/1f7908674d548d5ef4e7",
+    "published_at": "2026-11-29T01:23:31+00:00",
+    "source": "qiita_ai"
+  },
+  {
+    "title": "非IT公務員が1年で20リポジトリ作った生存戦略 — プロンプトエンジニアリングで開発者になる",
+    "summary": "はじめに\n2025年5月、私はITとは無関係の40代公務員でした。\n2026年5月現在、GitHubに14のリポジトリを公開し、private含めると23のプロジェクトを開発しています。AIエージェントフレームワーク、物販管理システム、LINE Bot予約システム、LLM...",
+    "url": "https://qiita.com/fukukei23/items/f34d55dcd7d3c695d37e",
+    "published_at": "2026-11-29T01:14:33+00:00",
+    "source": "qiita_ai"
+  },
+  {
+    "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+    "summary": "The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor built on GPT-5.4 missed only 0.2 to 0.5 percent of harmful actions under standard attacks but nearly 23 percent when researchers used optimize",
+    "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+    "published_at": "2026-11-28T18:46:09+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"",
+    "summary": "Terence Tao outlines his vision of \"Big Math\" on the Hard Fork podcast. Instead of solo work, human-AI teams would systematically map thousands of problems. He also calls AI proofs from major tech companies \"toxic waste,\" saying the models solve problems but can't explain their results. Tao hopes fo",
+    "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
+    "published_at": "2026-11-28T14:45:01+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
+    "summary": "The UK Parliament is turning up the pressure on Anthropic. Committee chair Liam Byrne is demanding the unredacted METR safety report on AI acceleration by December 4. METR criticized Anthropic for cutting \"most informative\" evidence before publication. The episode raises broader questions about the ",
+    "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+    "published_at": "2026-11-28T13:42:00+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
+    "summary": "Google Deepmind tests the reliability of 18 AI models with \"Humanity's First Exam.\" Top models solve nearly every task family at least once, but even leaders like OpenAI's GPT-6.2 Astra stumble when asked for 16 straight correct answers. Visual perception accounts for 73 percent of errors, and more ",
+    "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
+    "published_at": "2026-11-28T11:12:30+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots",
+    "summary": "Embo raised $110 million in seed funding to build a universal robot brain with world models. Its AI learns how the physical world works from internet video and practices motor skills in simulation. Google Deepmind, Meta, and MIT researchers are behind the startup as the race for general-purpose robo",
+    "url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
+    "published_at": "2026-11-28T10:48:18+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "OpenAI countersues Apple over trade secret theft and alleged coercion of shared suppliers",
+    "summary": "OpenAI is suing Apple in a California court, accusing it of trade secret theft and of coercing shared suppliers. The countersuit follows Apple's own lawsuit from the summer. Just two years ago, the two companies teamed up to bring ChatGPT to the iPhone. Now OpenAI is building its own devices to comp",
+    "url": "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/",
+    "published_at": "2026-11-27T19:38:37+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Banned Nvidia Blackwell chips turn up in a Shanghai data center linked to Alice Huang, Bloomberg reports",
+    "summary": "Two Chinese companies installed Nvidia's powerful Blackwell chips at a Shanghai data center linked to Alice Huang, according to a Bloomberg investigation. A serial number led Bloomberg to Taiwanese manufacturer Gigabyte. Exporting these chips to China without a US license is illegal. The article Ban",
+    "url": "https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/",
+    "published_at": "2026-11-27T18:27:02+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Three studies from Meta and AMI Labs back Yann LeCun's bet on JEPA world models over large language models",
+    "summary": "Yann LeCun is pushing forward with his alternative to language models through his startup AMI Labs. The JEPA architecture aims to give machines an internal world model that captures cause and effect. Three new studies show progress in robot planning, more efficient training, and error correction, th",
+    "url": "https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models/",
+    "published_at": "2026-11-27T16:58:56+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Hackers breached the US Air Force's flagship Cloud One platform, report says",
+    "summary": "Hackers breached the US Air Force's flagship cloud platform. The article Hackers breached the US Air Force's flagship Cloud One platform, report says appeared first on The Decoder .",
+    "url": "https://the-decoder.com/hackers-breached-the-us-air-forces-flagship-cloud-one-platform-report-says/",
+    "published_at": "2026-11-27T16:06:43+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "OpenAI is building \"Athena\" data platform to cut down on AI agent guesswork",
+    "summary": "OpenAI's data agent in ChatGPT Work still isn't accurate enough. Under the codename \"Athena,\" the company is building a semantic layer that gives agents standardized definitions for business metrics. The tool could also put OpenAI in direct competition with Snowflake and Databricks. The article Open",
+    "url": "https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/",
+    "published_at": "2026-11-27T16:05:23+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Use of AI at International Space Station to Be Expanded - Roscosmos",
+    "summary": "MOSCOW (Sputnik) - Russian state space corporation Roscosmos plans to expand the range of tasks performed by Russian cosmonauts on the International Space Station (ISS) with the use of the GigaChat neural network, Roscosmos Deputy Director General Dmitry Gorshkov said on Saturday.",
+    "url": "https://sputnikglobe.com/20261128/use-of-ai-at-international-space-station-to-be-expanded---roscosmos-1125155970.html",
+    "published_at": "2026-11-28T13:48:07+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "This One Alexa Setting Can Stop Your Echo From Interrupting You",
+    "summary": "Is Alexa on your Echo speaker interrupting you frequently when talking to it? Here's a simple setting that gives you extra time when using voice commands.",
+    "url": "https://www.bgr.com/2326597/how-alexa-adaptive-listening-can-stop-interrupting-commands/",
+    "published_at": "2026-11-28T13:47:00+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "Data Center Design Guide: Planning Power, Cooling, and Cabling Before Construction",
+    "summary": "Why Data Center Design Comes First As the team at Integrated Technology Solutions often tells clients, a data center is only as good as its plan. Good data center design decides how well your facility runs for the next 10 to 15 years. It shapes your power bills, your uptime, and how easily you can… ",
+    "url": "https://techbullion.com/data-center-design-guide-planning-power-cooling-and-cabling-before-construction/",
+    "published_at": "2026-11-28T13:46:37+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "Microsoft moves Azure agents from read-only to resource changes under policy control, with 11,000 SRE agents now running inside the company",
+    "summary": "Microsoft's Azure AI agents can now directly manage cloud resources, with remediation tasks dropping from over 100 minutes to four. More than 11,000 agents already handle 10 percent of incidents end to end inside Microsoft's own engineering teams.",
+    "url": "https://completeaitraining.com/news/microsoft-moves-azure-agents-from-read-only-to-resource/",
+    "published_at": "2026-11-28T13:45:21+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "KIMS conclave highlights AI's growing role in transforming future of healthcare",
+    "summary": "KIMS conclave highlights AI's growing role in transforming future of healthcare",
+    "url": "https://www.news18.com/agency-feeds/kims-conclave-highlights-ais-growing-role-in-transforming-future-of-healthcare-10444940.html",
+    "published_at": "2026-11-28T13:45:01+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "5 cool things CarPlay could be useful for",
+    "summary": "CarPlay can do more than play music and show directions; don't miss these underrated tricks for when you're in the car.",
+    "url": "https://www.engadget.com/2325093/cool-things-carplay-useful-for/",
+    "published_at": "2026-11-28T13:45:00+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "AI encryption breakthrough fears: Could OpenAI and Anthropic expose bank transactions, private emails and government secrets with a hidden mathematical discovery?",
+    "summary": "AI companies may be moving closer to mathematical discoveries that could weaken the encryption protecting bank transactions, private messages and government records. OpenAI and Anthropic have reported advances in difficult computing problems, while experts warn that undisclosed progress could accele",
+    "url": "https://economictimes.indiatimes.com/world/us/ai-encryption-breakthrough-fears-could-openai-and-anthropic-expose-bank-transactions-private-emails-and-government-secrets-with-a-hidden-mathematical-discovery/articleshow/136249744.cms",
+    "published_at": "2026-11-28T13:43:29+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "Buy the Meta Quest 3S in Amazon's Black Friday sale and get a free $49.51 credit: How to claim - Mashable",
+    "summary": "Buy the Meta Quest 3S in Amazon's Black Friday sale and get a free $49.51 credit: How to claim Mashable Black Friday Sales on Top Quest 3 & Quest 3S Headstraps Road to VR Meta Put a Camera, Speakers and an AI Inside a Pair of Wayfarers, and Cyber Monday Made Them Cheaper Than All Year Kotaku Best VR",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBiNnpmaW1nTngzT1NrNDJPM3ZXRGF0U3F0bGRnS2xnYlVMbHIyd2VZZEM2YXBpR1lCMjBkb2xDYmNORi14cFo0b0U3djdFM1RVZXNzU0N6SElnNkQzNEVFVkx4a29OM2ZodXlVWjQ4QVY0UQ?oc=5",
+    "published_at": "2026-11-28T13:43:05+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "Harbinger scores $340M in latest funding rounds [update]",
+    "summary": "Electric truck maker Harbinger has been racking up wins in recent months, and after scoring a $300 million order from international shipping giant FedEx and a defense contract with the US military, the company has drummed up another $240 million in Series D funding. UPDATE 28NOV2026: now, they’ve go",
+    "url": "https://electrek.co/2026/11/28/harbinger-scores-another-240m-in-latest-investment-round/",
+    "published_at": "2026-11-28T13:40:00+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "DeepSeek pays for outside test of whether V4 Pro could escape human control",
+    "summary": "DeepSeek has paid an outside firm to test whether its flagship AI model could escape human control, the South China Morning Post reported on Saturday. The evaluation of V4 Pro was carried out by Concordia AI, a Beijing-based AI safety consultancy, and published on Wednesday. Concordia found that the",
+    "url": "https://thenextweb.com/news/deepseek-pays-for-outside-test-of-whether-v4-pro-could-escape-human-control",
+    "published_at": "2026-11-28T13:37:38+00:00",
+    "source": "newsdata"
+  }
+]
