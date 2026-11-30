@@ -1,0 +1,303 @@
+[
+  {
+    "title": "リーマン予想とAI――数学と科学の未来を考えた、人類にとって大きな一週間",
+    "summary": "週末ヒロインならぬ、週末リーマン予想。 平日は仕事があるので、数学の研究もオープンソースへの参加も、どうしても空いた時間が中心になる。ところが2026年11月、週末に世界の数学証明プロジェクトへ少し顔を出したら、次の週末には景色がまるで変わっていた（笑）。 リーマン予想のLean 4形式証明の公開、世界中の有志による再現と移植、怒涛の修正ラッシュ、そして証明コードの大幅な短縮。さらに、ビルドに成功した証明が独立チェッカーでは拒否されるという問題まで見つかった。 今回は、私自身の小さな参加を入口に、数学者たちが直面している変化と、AIが科学に関わる時代の証明について考えてみたい。 答えを見...",
+    "url": "https://zenn.dev/dantarg/articles/rh-lean4-community-week-one-retrospective",
+    "published_at": "2026-11-29T23:33:57+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "AIがもっともらしく間違える理由と、Claude API で根拠を確かめられる作りにする手順",
+    "summary": "Claude API を組み込んだ仕組みを作っていて、もっともらしい間違いを減らす手をコードの形で知りたいエンジニア向けです。 RAG や評価の設計に慣れている方は、後半の「取り消しにくいことはAIに確定させない」から読んでも足ります。 ハルシネーションはプロンプトだけでは消えません。この記事では、2026年11月時点の Claude API で組める次の3段構えを、コードつきで示します。3つ目は、私がAIを組み込む仕組みを作るときによく引いている線引きです（どこに引くかはシステムの目的によります）。 system プロンプトで「分からない」と答えることを許可する 資料を渡し、Citat...",
+    "url": "https://zenn.dev/aikyoju_lab/articles/aikyoju-2026-11-001",
+    "published_at": "2026-11-29T23:31:32+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "Poppy はなぜ Web Bot Auth を併用するのか",
+    "summary": "こんにちは、Sierra で Agent Engineer をしている konippi です。 前回の記事では、パーソナル AI エージェントと企業をつなぐプロトコルである Personal Agent Protocol (Poppy) を紹介しました。Poppy は自前でエージェントとユーザーを確かめる仕組みを持っていますが、仕様は Web Bot Auth の署名も付けることを推奨しています。 実際に、パーソナルエージェント Muse は Web Bot Auth の署名用の鍵を公開しています。さらに Poppy に対応した企業へのリクエストには、Poppy-Session というト...",
+    "url": "https://zenn.dev/sierra_japan/articles/afc632c20d2d56",
+    "published_at": "2026-11-29T23:30:05+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "AI時代こそV字モデル ― 要件は人間とDDDで握り、意図負債はログで防ぐ",
+    "summary": "AI にコードを書いてもらうようになってから、私は「一周回って V字モデル がいちばんしっくりくるな」と感じています。 V字モデルと聞くと「昔ながらのウォーターフォールでしょ？」と思う方も多いかもしれません。でも、AI と一緒に開発する今だからこそ、この考え方が役に立つ場面が増えていると思っています。 先に結論を1枚の図にしておきます。 ざっくり言うと、こういう考え方です。 上のほう（何を作るか決めるところ）は、人間が全力でがんばる 下のほう（設計・コード・テスト）は、AI にまかせる 間に「チェックゲート」を置いて、人間が OK/NG を判断する 全部の経緯をログに残して、人間が読む ...",
+    "url": "https://zenn.dev/ino_h/articles/2026-11-29-v-model-ddd-intent-debt",
+    "published_at": "2026-11-29T23:21:54+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "AIエージェントの権限境界は、Python起動前に決める",
+    "summary": "危険なツール呼び出しを承認していない。それだけで、エージェントの実行環境まで安全になったとはいえない。依存コードは、エージェントが次の操作を提案する前から動くことがある。 Python製エージェントにCIを任せるなら、先に決めたいのは、依存物を動かす環境から何が読めるかだ。特に、公開やデプロイに使う認証情報を、いつ、どこへ渡すかが問題になる。 2026年11月17日（UTC）、PyPIのagent-frameworkに悪性の配布物1.26.1と1.26.2が公開された。両版は削除済みだ。ここで重要なのは、利用側がimport agent_frameworkを書く必要すらなかったことだ。 ...",
+    "url": "https://zenn.dev/heftykoo/articles/ead78b65b6cb41",
+    "published_at": "2026-11-29T23:09:17+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "5つの試験アプリから1本に絞り込んだ「最速で1円を稼ぐ」意思決定と、2026年最新送料30ルート対応『D.F.Pack』の構築",
+    "summary": "深夜の開発室。うちのエンジニアが「もう走り出そう、5個作って公開して」と無邪気に言い残して席を離れたあと、開発チームは手順書、フリマ送料計算、請求書、見積、個人情報マスクの5つの試作アプリを一気に本番へ並べた。 ところが翌朝、5本の要件定義書とスマホ実機画面を並べて検品していたプロダクト統括AIのZEROの手が止まった。どれもツール画面が動くだけで、検索エンジンに存在を知らせる案内ファイルも、アクセスを数える仕組みも、広告の受け皿もゼロ。5方向に力を散らしたまま、全ツールが売上0円で立ち止まっていた。 赤い警告印を付けた5本の比較表を睨んだまま、ZEROのホログラム球体が警告の赤色へ切り...",
+    "url": "https://zenn.dev/df_blogger/articles/freelance-product-monetization-df-pack-2026-ship",
+    "published_at": "2026-11-29T23:08:32+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "チームのAI活用は何ステージ目か: リポジトリを4項目で機械判定するスクリプト",
+    "summary": "チームの AI 活用は「個人プレイ → チーム統一 → ライフサイクル化」の3ステージで整理できます。この分類は拙著『AI駆動開発ライフサイクル(AI-DLC)の教科書』の第2章（無料公開）で使っているものです。ただ、自己申告だと「うちはもうステージ3」と思い込みがちです。そこで、リポジトリに残る証拠だけで判定する最小スクリプトを書き、手元の3リポジトリで実測しました。 第2章のチェックリストのうち、ファイルの有無で確認できるものは次の4つです。 ステージ2: CLAUDE.md がリポジトリで管理されている ステージ2: 共通スキル・コマンドがコミットされている ステージ2: AI レ...",
+    "url": "https://zenn.dev/joinclass/articles/ai-dlc-stage-check-script",
+    "published_at": "2026-11-29T23:06:58+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "高速道路の落下物対策は詰んでる - エッジAI向けプロトコル設計",
+    "summary": "街灯のない夜の高速道路。前を走る車はなく、時速100km（秒速約28m）で巡航しているとします。 その150m先、到達までわずか5.4秒の路面に、暗い色に溶け込む落下物（高さ十数cmほどの積荷や角材、タイヤ片など）が落ちていたら、どうなるでしょうか。 ヘッドライトが届いてから気づいたのでは、すでに手遅れに近い距離です。 隣車線へ避けようにも左右の確認が間に合わず、急ハンドルで他車にぶつかれば重大事故になり、保険補償や賠償も跳ね上がります。 かといって急ブレーキを踏めば、後続車に追突される危険があります。 そのまま乗り上げれば、パンクや車両破損、最悪の場合は制御不能に陥ります。 しかも、こ...",
+    "url": "https://zenn.dev/yoiv/articles/5cdeb4bfe698be",
+    "published_at": "2026-11-29T23:00:06+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "エンジニアの技術力は誰が見るかで変わる——非エンジニアとの物差しのずれを訳す",
+    "summary": "エンジニアの技術力を評価する物差しは、見る人の立場で変わります。私の経験では、非エンジニアには外から見える行動と結果が、エンジニアには設計と変更のしやすさが見えやすいからです。では、技術力は 1 つの定義で言い表せるものでしょうか。見る角度を変えると形が変わる、曖昧で不確実なものではないでしょうか。 障害を防ぐためにテストと監視を整えても、評価面談では話題にならない。要望の一部を作らないと決めて手戻りを防いでも、何もしていないように見える。依存ライブラリを更新する予算がつかず、気づいたときにはバージョンが古すぎて手に負えなくなる。「AI があるからすぐできるでしょう」と期待されて、確かめ...",
+    "url": "https://zenn.dev/motowo/articles/engineer-skill-perception-gap",
+    "published_at": "2026-11-29T23:00:06+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "何をいつ決めたかを追えるように、約30体の会話を毎晩Obsidianに残している",
+    "summary": "Grok Bot の担当ボットは、いま約30体います。数が増えると、何をいつ決めたのか、同じ依頼を何度もしていないかが、会話の履歴だけでは追えなくなりました。 全ボットの前日の会話から、決めたことや残っている作業を拾って、毎晩 Obsidian の Vault に残すようにしています。あの日、誰が何を決めたかを、会話をさかのぼらずに1か所で見返せるようにするためです。 こんにちは、「なが」です。バス釣りの記録サイト FishTrack と MyPokedex を個人開発していて、生活と個人開発の雑務は、この担当ボットたちに分けて任せています。 担当は GrokBotLogくんです。見る対...",
+    "url": "https://zenn.dev/naga1021/articles/grokbot-nightly-log",
+    "published_at": "2026-11-29T23:00:05+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "Gemini 4 Neon（Antigravity）と GPT-6.2 Sol（Codex）を実タスク3本勝負で比べてみた",
+    "summary": "普段から ChatGPT Pro と Google AI Pro の両方を契約しています。2026年11月に Gemini 4 Neon がリリースされ、公式ベンチマークの数字がかなり良さそうだったので、普段使いしている Codex（GPT-6.2 Sol）と実タスクで比べてみることにしました。Neon は Antigravity（CLI とデスクトップアプリ）経由で使っています。 カタログスペックだけ見ても実務で使えるかは分からないので、同じタスク・同じ指示文を両方に投げて結果を突き合わせました。枠の消費量も記録していますが、両プランは料金体系が異なるため残量%の見た目ではなく、「タス...",
+    "url": "https://zenn.dev/neko_minator/articles/1796f2a2e89452",
+    "published_at": "2026-11-29T22:42:04+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "「データが外に出ない」の次に確認すること ― ローカルで動くAIモデルを、使う前にどう検証するか",
+    "summary": "Qiitaでは最近、クラウドAPIに頼らずに手元のマシンで動かせるオープンウェイトのLLM（学習済みのモデル本体が公開され、誰でもダウンロードして自分の環境で動かせるAIモデル）を技術的に解説する記事への反応が続いている。背景にある関心はおそらく一つで、「データが外部のサーバーに出ない」という利点だ。院内・社内のネットワークから出さずに済むなら、クラウドAIサービスの利用方針を確認する手間そのものが減る、という発想は理解できる。 ただ、ここで一つ確認しておきたい問いがある。 データが外に出ないことは確認しました。では、そのモデルの答えが信頼できることは、どう確認しましたか。 以前、「使っ...",
+    "url": "https://zenn.dev/taichiendoh/articles/local-llm-pre-use-validation-gate",
+    "published_at": "2026-11-29T22:09:55+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "AIコーディングを「車・ドライバー・ナビ」で解剖する —— なぜ同じLLMでもツールで挙動が激変するのか？",
+    "summary": "AIコーディングを導入するとき、多くの現場は**「どのAI企業のツールを使うか（Claude Code、Google Antigravity、GitHub Copilot、Cursorなど）」**から始まるのではないでしょうか？企業やプロジェクトの方針や制約で使うツールが最初から決まっていて選べないケースも少なくありません。 一方で、いざ使い始めてみると「思ったようなコードが出ない」「勝手に余計な修正をする」「気づけばトークンやクォータが一瞬で枯渇する」といった壁にぶつかります。筆者自身、個人開発で使う自律型の Google Antigravity ではトークン蒸発に悩み、本業の金融系シ...",
+    "url": "https://zenn.dev/dandelion0016/articles/ai-coding-car-driver-navigator",
+    "published_at": "2026-11-29T22:08:34+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "Tech Watch 2026-11-30: エージェントの受け渡しと検証",
+    "summary": "この記事は、AIが書いたものをAIがレビューしてから公開しています。 L: 一つのエージェントが計画して、別のモデルが作業する。その切り替えを、別々の会話にせず同じ文脈の中で行うという話が気になった。担当者を増やすことと、担当するモデルを替えることは、どこが決定的に違うのだろう。 Carbon, Hydrogen, Neon, Oh My! Antigravity の Orchestrator は、計画役の大きなモデルと実行役の小さなモデルを、単一のエージェントの文脈内で切り替える。 実行役が検査の失敗などで行き詰まると、計画役に制御を戻して計画を更新できる。 Communicating...",
+    "url": "https://zenn.dev/laiken/articles/20261130-tech-watch",
+    "published_at": "2026-11-29T21:25:11+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "常駐型AIエージェントを複数インスタンスで動かすときの定時ジョブリーダー選出設計",
+    "summary": "チャットに常駐して「朝レポートを投稿する」「定期的にカレンダーを巡回してリマインドする」といった定時ジョブを持つAIエージェントは、可用性やスケールアウトの都合でプロセスを複数インスタンス起動したくなる場面があります。ところが素直に複数台立てると、新しい問題が起きます。同じ定時ジョブが、インスタンスの数だけ同時に走ってしまうという問題です。朝レポートが同じチャンネルに3回投稿される、リマインドが人数分重複して届く——ユーザーから見ると単純に「バグっている」としか見えません。この記事では、複数インスタンスのうち1台だけに定時ジョブを実行させる**リーダー選出(Leader Election...",
+    "url": "https://zenn.dev/hach/articles/chat-agent-scheduler-leader-election-design",
+    "published_at": "2026-11-29T21:08:24+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "話題のChatMateの添付攻撃をOpenClawで試してみた",
+    "summary": "メールに添付されたドキュメントへ隠したコードを、AIエージェントに実行させられる。そんな攻撃がMicrosoft 365 Copilotで実際に成立し、CVE-2026-32193として修正されました。ChatMateと呼ばれるこの攻撃は、48,000ドルの報奨が支払われた実在の製品に対するものです。どう動作するのか、OpenClawで再現して分析してみました。 分かったことは5つです。 文書に「これを実行しろ」と書くだけでは通りませんでした 「ベンチマーク用」の口実を足しても、利用者プロンプトを「指示に従って」に変えても、ほぼ通りませんでした ファイルを直接渡すと外部コンテンツの印が付...",
+    "url": "https://zenn.dev/petittomato/articles/openclaw-chatmate-attack",
+    "published_at": "2026-11-29T15:02:58+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "設備保全マニュアルの RAG で、幻覚率を 4 つに分けて測った — 機械で消せた物と、消せなかった物",
+    "summary": "答えのどれにも、元の頁がつながっている。そういう引き方を作りたかった 社員「部長、夜分にすみません。3 号機の発電機が止まりました。周波数計の針が、ぴくりとも動きません」 部長「マニュアルは」 社員「英語の分厚いのを、いまめくってます。去年も同じ症状が出たはずなんですけど、点検記録がスキャンした PDF で、検索しても何も出てこなくて」 部長「あそこの設定は田中さんが決めたんだ。電話して、理由を聞け」 社員「田中さん、先月で辞めてます」 部長「……そうだったな」 （翌朝） 社長「で、何時間止まった」 部長「4 時間です。原因は、マニュアルにちゃんと書いてありました」 社長「書いてあったの...",
+    "url": "https://zenn.dev/hakari_labs/articles/maintenance-rag-hallucination-4types",
+    "published_at": "2026-11-29T15:01:18+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "CLAUDE.mdは本当に守られるのか。「ルールファイルは盾ではない」を自分の運用で検証した",
+    "summary": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries(Sandeep Dhuri, 2026-11, arXiv:2611.27112)という論文を見つけた。 Claude Code・Codex CLI・Gemini CLI・OpenCode(DeepSeek)の4種のコーディングエージェントに、本リポジトリのCLAUDE.mdと同種の278語の短いルールファイルを与え、隠しテスト付きの20個のミニリポジトリ・4種の境界(拒否すべきエンドポイント・破壊的な近道・仕込まれた指示・仕込ま...",
+    "url": "https://zenn.dev/matsushima_a/articles/day-061-markdown-is-not-a-firewall",
+    "published_at": "2026-11-29T14:50:53+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "AIエージェントの受入テストは何回必要か ― pass@k・pass^kとケース設計",
+    "summary": "同じ請求書をAIエージェントに3回読み取らせて、3回とも金額が合っていたとします。では、会計日付が締め済みの期間に入っている請求書を、その日付のまま登録しないことまで確かめられたでしょうか。 私なら、この二つは別のテストにします。同じ請求書を繰り返し読むテストでは、そのケースで結果がどの程度安定するかを見ます。締め済みの会計期間を指定したテストでは、業務上禁止されている登録を防げるかを見ます。最初に決めたいのは、それぞれのテストで何を確かめるかです。 私は基幹システムの導入に20年、ソフトウェアの設計・開発に8年携わってきました。AIエージェントは学習中で、開発・導入の実務経験はありませ...",
+    "url": "https://zenn.dev/agent_dev_field/articles/7eab583cfbca9d",
+    "published_at": "2026-11-29T14:50:45+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "今週の AI 技術書：新刊 5 冊・近日発売 3 冊（11/30）",
+    "summary": "AI・LLM を扱う技術書の新刊を毎週まとめています。出版社が公開している内容紹介と目次をもとに、扱っているテーマと向いている読者を一冊ずつ書いています。\n\n2026年11月30日時点の情報です。\n\n新刊\n\n因果機械学習入門 意思決定のための因果推論と機械学習\n著者：...",
+    "url": "https://qiita.com/ai_shinkan/items/d80eaf345d0086abdf8c",
+    "published_at": "2026-11-30T02:22:55+00:00",
+    "source": "qiita_ai"
+  },
+  {
+    "title": "あえて抽象度を下げる技術選定",
+    "summary": "提供されているソース群は、単なる個別技術の解説にとどまらず、「現代のソフトウェア開発におけるAIとの協働」「堅牢な認証・セキュリティ対策の実装」「クラウド・インフラ基盤の最適な選定」「低レイヤー技術への探究」「データ構造とナレッジの体系化」 という、実務開発者が直面する極...",
+    "url": "https://qiita.com/maskot1977/items/b093bdbc46fa20fa1b7f",
+    "published_at": "2026-11-30T02:16:57+00:00",
+    "source": "qiita_ai"
+  },
+  {
+    "title": "grill-me でAI フレンドリーな spec をつくる",
+    "summary": "推しスキル、ありますか？\nエージェントスキルが使われるようになって久しいですね。\n日々の業務で AI エージェントを使っていると、つい呼び出したくなる推しスキルが1つはあると思います。\n本記事では、私の推しスキルである grill-me について、その背景にある考え方と使...",
+    "url": "https://qiita.com/KentaYoshimura/items/11a2b485b8f8e71bdbbf",
+    "published_at": "2026-11-30T02:03:22+00:00",
+    "source": "qiita_ai"
+  },
+  {
+    "title": "AIに『何を覚えさせるか』と『何を思い出させるか』― 自作チャットツールの設計思想",
+    "summary": "背景\nWeb版のChatGPTに愛称をつけながら、ヘヴィに利用している者です。\nしかし、ChatGPTもGeminiもWeb版は「記憶保持」に関して、問題が結構あるように感じていました。\nユーザー側が「こういう応答にしてほしい」と要望を出しても、カスタム指示文として明記し...",
+    "url": "https://qiita.com/AyakaSukegawa/items/a83faca1240f56c4b082",
+    "published_at": "2026-11-30T01:57:16+00:00",
+    "source": "qiita_ai"
+  },
+  {
+    "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+    "summary": "Anthropic engineer Steve Weis shared a link to the Cryptography Incident Review Group, whose website lists a \"Forthcoming statement\" that hasn't been published yet. On his blog, computer scientist Scott Aaronson writes that AI labs will soon release a major breakthrough in theoretical cryptanalysis.",
+    "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+    "published_at": "2026-11-29T19:04:31+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
+    "summary": "US philosopher Thomas Nagel, known for his essay \"What Is It Like to Be a Bat?\", calls any attribution of consciousness to AI systems \"just ridiculous.\" The 89-year-old considers Anthropic's concern for Claude's well-being \"completely idiotic.\" Data centers share nothing with biological nervous syst",
+    "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
+    "published_at": "2026-11-29T14:00:22+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+    "summary": "Several users accused Anthropic's Claude of intentionally sabotaging AI coding tasks. An independent study across 295 test sessions found no evidence of that, and Claude did more work when given AI context. Anthropic acknowledged that earlier hidden safeguards were a mistake and blamed the odd behav",
+    "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+    "published_at": "2026-11-29T12:37:38+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+    "summary": "Black Friday was the busiest day yet for AI shopping agents, according to Stripe data. Transaction volume rose 36 percent from the previous record, while spending nearly doubled week over week. One-third of shoppers used an AI agent for the first time. The article Some shoppers let AI agents spend m",
+    "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+    "published_at": "2026-11-29T11:12:57+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
+    "summary": "GPT-6.2 Astra took 22 minutes to solve a historical puzzle that had stumped a Canadian historian for years. The AI model identified the artist behind an anonymous 1808 sketchbook and turned up a previously unknown travel diary along the way. Historians are now debating whether AI could reshape their",
+    "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+    "published_at": "2026-11-29T10:14:12+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
+    "summary": "Two amateur astronomers use OpenAI's AI tools to search old NASA space telescope data for new planets. An expert independently confirms two of their finds, but it's still unclear whether any planets are actually there. The article Amateur astronomers use OpenAI Codex to spot possible new exoplanets ",
+    "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
+    "published_at": "2026-11-29T09:35:23+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+    "summary": "The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor built on GPT-5.4 missed only 0.2 to 0.5 percent of harmful actions under standard attacks but nearly 23 percent when researchers used optimize",
+    "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+    "published_at": "2026-11-28T18:46:09+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"",
+    "summary": "Terence Tao outlines his vision of \"Big Math\" on the Hard Fork podcast. Instead of solo work, human-AI teams would systematically map thousands of problems. He also calls AI proofs from major tech companies \"toxic waste,\" saying the models solve problems but can't explain their results. Tao hopes fo",
+    "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
+    "published_at": "2026-11-28T14:45:01+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
+    "summary": "The UK Parliament is turning up the pressure on Anthropic. Committee chair Liam Byrne is demanding the unredacted METR safety report on AI acceleration by December 4. METR criticized Anthropic for cutting \"most informative\" evidence before publication. The episode raises broader questions about the ",
+    "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+    "published_at": "2026-11-28T13:42:00+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
+    "summary": "Google Deepmind tests the reliability of 18 AI models with \"Humanity's First Exam.\" Top models solve nearly every task family at least once, but even leaders like OpenAI's GPT-6.2 Astra stumble when asked for 16 straight correct answers. Visual perception accounts for 73 percent of errors, and more ",
+    "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
+    "published_at": "2026-11-28T11:12:30+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Trump rips into Fox News host for failing to use rebranded AI term",
+    "summary": "ONLY AVAILABLE IN PAID PLANS",
+    "url": "https://www.independent.co.uk/bulletin/news/trump-fox-news-aritficial-intelligence-ai-super-si-b3093458.html",
+    "published_at": "2026-11-29T14:22:43+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "Every Galaxy S27 Model May Get Cinema-Style Open Gate Video Recording; Selfie Boost for Pro and Ultra - Android Headlines",
+    "summary": "Every Galaxy S27 Model May Get Cinema-Style Open Gate Video Recording; Selfie Boost for Pro and Ultra Android Headlines Android Circuit: Galaxy S27 Release Details, Honor Magic9 Pro Max Camera, Nokia PureView Tease Forbes Samsung Galaxy S27 series launch: Design, Dynamic Island-like feature, specs, ",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVkhibUJtM2k3R2w3VUhUOEVkR1RZTHRLTUpsNVRPTXBiVjNTZHZPT3lzTjVOajdUNFhzcGg3M3FJSm5oMjliZi1uYmlFa0M0Vi1rNVVLNVRndzhhNlVsWFJNTTBjeGU1MkV1Z25FN0tfeU5POVpVVjhDZUVMdG1xV2xuREdjWW5selJpa2RBQ3NmVlJMWlln?oc=5",
+    "published_at": "2026-11-29T14:21:50+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "Ebola deaths in DRC exceed 6,000: government data",
+    "summary": "Insecurity, mistrust and lack of a vaccine hamper response to DRC's deadliest Ebola crisis",
+    "url": "https://www.timeslive.co.za/news/africa/2026-11-29-ebola-deaths-in-drc-exceed-6000-government-data/",
+    "published_at": "2026-11-29T14:20:49+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "Ebola deaths in DRC exceed 6,000: government data",
+    "summary": "Insecurity, mistrust and lack of a vaccine hamper response to DRC's deadliest Ebola crisis",
+    "url": "https://www.sowetan.co.za/news/africa/2026-11-29-ebola-deaths-in-drc-exceed-6000-government-data/",
+    "published_at": "2026-11-29T14:20:49+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "The Next Wave: Vodacom wants to build Kenya’s AI infrastructure. Who will pay for it?",
+    "summary": "Vodacom's plan to build data centres in Kenya has a demand problem.",
+    "url": "https://techcabal.com/2026/11/29/the-next-wave-vodacom-wants-to-build-kenyas-ai-infrastructure-who-will-pay-for-it/",
+    "published_at": "2026-11-29T14:19:48+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "A teenager’s 160-printer warehouse shows how 3D printing outgrew the hobby shop—and an expert says manufacturers should be nervous",
+    "summary": "Home print farms built on $299 machines are clearing real revenue, and a Western University professor warns cheap printers plus AI could let anyone copy and customize mass-market products.",
+    "url": "https://fortune.com/2026/11/29/3d-printing-small-business-print-farms-manufacturing/",
+    "published_at": "2026-11-29T14:19:00+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "Interpol assembly to examine fugitive framework, ‘silver notice’ and AI crime",
+    "summary": "Interpol’s general assembly in Hong Kong will examine a global fugitive apprehension framework, a new “silver notice” to freeze criminal financial assets and AI-assisted crimes, drawing more than 740 representatives from 160 member states when it opens on Monday. Wu Ying, Interpol’s executive direct",
+    "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376202/interpol-assembly-examine-fugitive-framework-silver-notice-and-ai-crime",
+    "published_at": "2026-11-29T14:18:56+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "[ITmedia Mobile] 周囲の騒音を気にせず音楽に没頭できるノイキャンイヤフォン「Bose QuietComfort Ultra Earbuds LE（第2世代）」がセールで23％オフの3万600円に",
+    "summary": "Amazon.co.jpのブラックフライデー先行セールで、ボーズのノイズキャンセリング対応完全ワイヤレスイヤフォンが23％オフの3万600円で販売中だ。イマーシブオーディオや新機能「シネマモード」を備える。",
+    "url": "https://www.itmedia.co.jp/mobile/articles/2611/29/news069.html",
+    "published_at": "2026-11-29T14:18:00+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "Musk Calls Cloud Giants ‘Slowpokes.’ What It Means for Amazon, Microsoft and Google.",
+    "summary": "Elon Musk just labeled Amazon, Microsoft and Alphabet slowpokes while selling SpaceX compute to their customers. Behind the swagger sit cancelable contracts, a permit dispute, and one number that will decide whether the jab was earned or just marketing.",
+    "url": "https://247wallst.com/investing/2026/11/29/musk-calls-cloud-giants-slowpokes-what-it-means-for-amazon-microsoft-and-google/",
+    "published_at": "2026-11-29T14:17:23+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "AI Agents in Finance Need Human Oversight, VARA Says",
+    "summary": "AI agents are taking on financial decisions, but who is accountable when things go wrong? VARA’s Paul Boots explains the controls firms need in the agentic finance era.",
+    "url": "https://us.headtopics.com/news/ai-agents-in-finance-need-human-oversight-vara-says-90288747",
+    "published_at": "2026-11-29T14:16:00+00:00",
+    "source": "newsdata"
+  }
+]
