@@ -1,0 +1,310 @@
+[
+  {
+    "title": "【ウェビナー参加レポ】「AIを導入しても速くならない」をどう打破するか？主体的なAI駆動開発（AIDD）の実践とプロセス再設計",
+    "summary": "ソフトウェア開発における生成AIの活用は、単なるコード補完やQ&A支援にとどまらず、要件定義から設計、実装、テスト、デプロイ、運用に至る開発ライフサイクル全体をAI主体で推進するAI駆動開発（AIDD：AI-Driven Development）へと急速にシフトしています。 先日、先進的なAI駆動開発を実践されている組織のウェビナーに参加する機会がありました。そこで語られていた「ツールを入れただけでは現場は速くならない」という課題意識と、それを克服するためのプロセス再設計のフレームワークは、課題の根本を捉えた内容で、大きな学びがありました。 本記事はそのウェビナーで提示された事例や知見を...",
+    "url": "https://zenn.dev/0rv3/articles/e0381a7fe3f21e",
+    "published_at": "2026-12-01T06:50:10+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "Five checks before you trust a text-to-video model",
+    "summary": "Most AI video tools are judged on demos, not on whether the clip survives contact with a real edit. These are the checks I run before using one for anything that ships. If the landing page lets a visitor run a prompt, you learn more in one minute than from any feature table, and you see how the t...",
+    "url": "https://zenn.dev/flowaistudio/articles/81b66c3a9da1b6",
+    "published_at": "2026-12-01T06:31:46+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "二つの台帳を同期する前に：前回値・反映元ID・保留で分けた架空8変更の試作",
+    "summary": "二つの台帳に差があっても、更新日時が新しい方を行ごとコピーすると、別の担当者が直した項目を戻してしまうことがあります。 2026年10月28日の検証ラボの試作記録では、架空の商品台帳を使い、変更を「反映する・反映不要・保留」に分けました。この記事では、二つのデータを同期する機能を設計する技術者向けに、判断に使った前回値と変更の由来、コピーへの反映結果を説明します。 対象は二つの台帳、各6商品、6場面の8変更です。生成AIが変更を整理し、Pythonが条件を確認してコピーへ反映しました。 台帳AとBには、どちらにも価格と案内文があります。ただし、項目ごとに値の採用元を決めました。ここでは、...",
+    "url": "https://zenn.dev/hirosta/articles/field-change-origin-and-conflict",
+    "published_at": "2026-12-01T06:00:09+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した",
+    "summary": "Claude Code が作業する様子を見ていると、目的のファイルにたどり着くまでに結構時間を使っているように感じました。 そこで、.claude/rules/ にキーワード→ファイルパスマップを置き、マップあり・なしで計測しました。マップは、機能を呼ぶ言葉とファイルの場所を並べた Markdown の表です。 設計書から名前の推測しにくい機能では、マップなしでファイルの特定にツール呼び出し 7 回・約 25 秒かかりました。マップを置くと、2 回・約 8 秒で正しいファイルにたどり着いています（どちらも 5 回の中央値）。 ここでいう設計書は、日本語の機能名を決めている仕様書や企画書で...",
+    "url": "https://zenn.dev/happy_elements/articles/ba33693ccc1228",
+    "published_at": "2026-12-01T05:59:46+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "2027年、AI をどう捉えるか",
+    "summary": "Google Cloud Japan Advent Calendar 2026 の 1 日目の記事です！まずは 1 日目ということで、ちょっと肩の力を抜いて「2027年、AI をどう捉えるか」というテーマで、今の自分が感じていることを書いてみたいと思います。 ※この記事の内容は筆者個人の見解であり、所属組織の公式見解を代表するものではありません。 ネットワークの話をするときによく出てくる OSI 参照モデルに例えるなら、これまでの生成 AI は完全に L7（アプリケーション層）〜なんなら L8（人間と対話する魔法のレイヤー） として捉えられてきました。 「チャット画面を開いて、すごいモデ...",
+    "url": "https://zenn.dev/google_cloud_jp/articles/how-to-think-about-ai-in-2027",
+    "published_at": "2026-12-01T05:57:52+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "ブラウザ側Opus圧縮＋Whisperで長尺動画の文字起こしを高速化する実測ベンチマーク",
+    "summary": "長尺の会議録画やインタビュー動画（MP4 / WAV）をクラウドの AI 文字起こしサービスにかける際、実運用で最も大きなボトルネックになりやすいのは「推論時間」よりも生の動画ファイル自体のアップロード時間です。 本記事では、クライアント側（ブラウザ内）で音声トラックだけを軽量な Ogg/Opus に抽出・圧縮してから、Cloudflare Workers AI 上の Whisper Large-v3-Turbo で並列文字起こし＋タイムスタンプ結合を行うアーキテクチャと、実録音データを用いた 2026 年 11 月の実測ベンチマーク結果を整理します。 一般的な Web 文字起こしツール...",
+    "url": "https://zenn.dev/yanliuvoce/articles/2d749c41d5ebad",
+    "published_at": "2026-12-01T05:57:28+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "AI搭載CMSではなく、CMS搭載AI ― 既存のCMSの上でAIがサイトを組むまで",
+    "summary": "writeWiredというCMSを開発しています。企業の会員サイトや医療従事者向けサイトのように、業務に合わせて作り込むサイトで使われるCMSです。 このCMSの上で、AIがサイトのテンプレートそのものを組めるようになりました。ワイヤーフレームを渡すと、データの定義、表示のJSP、中身のコンテンツまでを出せます。 この記事では、そこに至るまでに何が壁で、何で越えたかを書きます。 CMSにAIの機能を足す、という考え方があります。記事の下書きを作る、要約する、といったものです。 ここで書くのは逆向きの話です。AIがCMSを道具として使います。CMSが持っている構造と制約が、そのままAIの仕...",
+    "url": "https://zenn.dev/takao_kouda/articles/ca36e690b5fdfb",
+    "published_at": "2026-12-01T05:21:33+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "動画学習の入力処理を見直す：DALI／NVDECでデコードからGPU",
+    "summary": "動画モデルの学習では、モデルに渡す前にも仕事があります。動画を開き、フレームを取り出し、リサイズや正規化をして、GPUへ送る。入力の準備が間に合わなければ、学習側は次のバッチを待つことになります。 手元の動画分類実装では、OpenCVでフレームを取り出す経路に加えて、DALIとNVDECを利用する経路を用意しました。この記事では、その構成と、速度を比較する前にそろえるべき条件を整理します。条件を統一した性能測定はまだ行っていないため、高速化率を示す記事ではありません。 今回の2つの経路を簡略化すると、次のようになります。 ポイントは、デコードの場所だけでなく、その後の画像をどこに置いて処...",
+    "url": "https://zenn.dev/nauh_blog/articles/18bd4f49ba97b5",
+    "published_at": "2026-12-01T05:00:06+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "【未来クライム】尚栄高校スクールコース第4回 — Canvasでサイトを作って、みんなで仕上げる",
+    "summary": "未来クライム スクールコース（美唄尚栄高校向け）第4回の教材です。誰に見てほしいかを決めてこれまでの構成を見直し、Gemini Canvasで候補を作り、グループで1つ選んで仕上げていきます。",
+    "url": "https://zenn.dev/is0629sy/books/mirakura-shoei-04",
+    "published_at": "2026-12-01T04:51:49+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "クリエイターの審査にMuse Wonder APIを使う：実データでの検証とコスト試算",
+    "summary": "この記事は EveryInfra ブログ からの転載です（原文が正本です）。 2026年11月4日の11:18〜11:42（ET）、シンガポール時間では11月5日の00:18〜00:42に、NASA、National Geographic、Notionの三つのブランドアカウントを対象にクリエイターチェックを行いました。EveryInfraのTikTokとYouTubeのエンドポイントを使い、36件のリクエストを送信しました。課金されたのはそのうち三十件で、合計$0.01668です。最も参考になった数字は意外なものでした。National GeographicはTikTokで9.7百万人の...",
+    "url": "https://zenn.dev/everyinfra/articles/meta-muse-wonder-api-creator-due-diligence",
+    "published_at": "2026-12-01T04:35:25+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "サーキットブレーカーの失敗回数と半開で、呼び出しをいつ止めるか｜LLM APIのクライアント側",
+    "summary": "2026-12-01時点の情報です。 LLM API への呼び出しが連続して失敗するとき、クライアントは再試行を続けるか、しばらく呼ぶのをやめるかを決めます。呼ぶのをやめる側の形がサーキットブレーカーです。この記事では、Microsoft Learn の Circuit Breaker パターンに書かれた3つの状態（Closed、Open、Half-Open）を、Python の標準ライブラリだけで模したモデルに置き、失敗回数の閾値、窓のリセット、タイムアウト、半開で必要な連続成功が、呼び出しを止める時間をどう変えるかを数えます。数値はすべて架空の呼び出し列です。実在の API の制限値...",
+    "url": "https://zenn.dev/cauchye_asia/articles/circuit-breaker-half-open-client-stdlib",
+    "published_at": "2026-12-01T03:18:54+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "M4 Mac mini (16GB) で複数ローカルLLMを扱うための外付けNVMe SSD選びとストレージ設計メモ",
+    "summary": "本記事は SiliconBench の設計ガイドをもとにしたダイジェスト下書きです。詳細な比較表と注意事項は末尾の完全版リンクをご参照ください。 Ternary-Bonsai-2.5-27B-Q2_0-mtp.gguf でも単体 7.37 GiB あり、複数モデルと ~/.cache/huggingface を置くと数十 GB がすぐ埋まります。 16GB 機は macOS が内蔵 SSD を Swap 領域としても利用するため、空き容量が逼迫すると全体の応答性が低下します。 Apple Silicon（M1〜M4）の Mac は USB 3.2 Gen 2x2（20Gbps）をサポート...",
+    "url": "https://zenn.dev/auto_tool_lab/articles/m4-mac-mini-external-nvme-ssd-llm-storage",
+    "published_at": "2026-12-01T03:15:45+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "新モデルが出たら1日で評価する ― 自前LLMベンチの作り方と乗り換え判断",
+    "summary": "新モデルが出るたびに、公開ベンチマークの順位だけでは決められない——自分の業務タスクで測る「自前ベンチ」の設計、コストの測り方、評価ハーネスの実装と運用を、手順とコード断片で渡す実務書です。早期版（無料3章＋有料1章）で、発売後に採点設計・失敗パターン図鑑・乗り換え判断表などの章を順次追記していきます。",
+    "url": "https://zenn.dev/tokenbenchlab/books/fe970069e89e62",
+    "published_at": "2026-12-01T03:02:02+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "許可の確認 228 枚を数えて、聞く場面を絞った",
+    "summary": "Claude Code の許可の確認を 6 日 18 時間数えると、228 枚のうち筆者にしか決められなかったのは 13 枚でした。聞く場面を絞るルールを入れ、その前と後も比べました。 228 枚のうち 213 枚（93.4%）を許可しました。判定を付けた 224 枚のうち、筆者が決める必要があったのは 13 枚（5.8%）です 聞く場面を 6 つに絞るルールの前と後の同じ 31.9 時間で、カードは 61 枚から 12 枚、応答 1,000 回あたりでは 10.21 枚から 1.03 枚になりました ただし直接の Bash のカードは、ルールを入れる前にほぼ出なくなっていました。減った...",
+    "url": "https://zenn.dev/ryoushi_s/articles/45562d7345caaa",
+    "published_at": "2026-12-01T03:01:07+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "バイブコーディングの注意点 ―「動いた」の先で踏んだもの",
+    "summary": "この記事はLITALICO Engineers Advent Calendar 2026 カレンダー3 の 3日目の記事です 「バイブコーディング」という言葉があります。 コードをほとんど読まずに、AI に頼んで、動いたら次へ進む書き方です。 試作や個人のツールなら、これでかなりのものが作れます。 ただ、業務のコードに持ち込むと、「動いた」の先で踏むものがありました。 しかも踏んだものには、型がありました。 この記事では、その型と、踏まないための備えを書きます。 先に結論を書くと、ポイントは 5 つです。 バイブコーディングしてよいかは、「壊れたら誰が困るか」で決める。 困るのが自分だけ...",
+    "url": "https://zenn.dev/litalico/articles/740e19baf34231",
+    "published_at": "2026-12-01T02:30:24+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "AIのコスト、それって高いの？安いの？ ― 妥当性の考え方・効果測定・最適化",
+    "summary": "この記事はLITALICO Engineers Advent Calendar 2026 カレンダー3 の 1日目の記事です AI のツールや API を使い始めると、毎月の請求額が少しずつ増えていきます。 そのうち、「これって払う価値あるの？」と聞かれます。 あるいは、自分で気になりはじめます。 この記事では、AI のコストの妥当性をどう考えるかを書きます。 先に結論を書くと、ポイントは 4 つです。 妥当性は、金額ではなく「何と比べて、成果 1 つあたりいくらか」で決まる。 請求額の大小には意味がない AI には、従来の SaaS にない事情がある。 使い方でコストが桁で変わり、効果...",
+    "url": "https://zenn.dev/litalico/articles/eb5fdc8282f665",
+    "published_at": "2026-12-01T02:29:58+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "「LLM の書くコードは汚い」と言われたので、綺麗の基準を CI に載せる仕組みを考えた",
+    "summary": "この記事はLITALICO Engineers Advent Calendar 2026 カレンダー3 の 5日目の記事です チームの開発エンジニアから、こう言われました。 「LLM が書いたコード、汚くて読みづらいです」 LLM に書かせるコードが増えるほど、読む側の負担は増えます。 動くコードでも、読みづらければレビューに時間がかかり、直すときに手が止まります。 そこで、次の 2 つを考えました。 チームが「綺麗」としているコードを、Few-shot や RAG で LLM に見せれば直るのか 「綺麗」の基準を LLM などで分析して、CI でチェックできないか この記事は、まだ考え...",
+    "url": "https://zenn.dev/litalico/articles/53422ec3c5174d",
+    "published_at": "2026-12-01T02:29:09+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "「なぜこうなっているの？」に LLM で答える ― 開発の経緯を引き出す RAG は、検索より記録の持ち方で決まる",
+    "summary": "この記事はLITALICO Engineers Advent Calendar 2026 カレンダー3 の 7日目の記事です コードは残りますが、「なぜこう書いたか」は残りません。 理由は PR の本文やレビューのやり取り、Slack、当時の担当者の頭の中に散らばっていて、担当者が異動するとわからなくなってしまうからです。 AI がコードを書く量が増えると、この問題は大きくなります。 書かれる量が増えるほど、理由が埋もれる場所も増えるからです。 その結果、次のようなことが起きます。 不自然に見えるコードを「直した」ら、過去に踏んだ障害をもう一度踏む 同じ議論を、半年ごとに一からやり直す ...",
+    "url": "https://zenn.dev/litalico/articles/6b2a33cbce4990",
+    "published_at": "2026-12-01T02:28:24+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "欠損フィールドは何を意味するか：Folkbench の公開ゲートとサンプル窓",
+    "summary": "空白や「未提供」のフィールドは、ゼロ、障害、あるいは隠れた低評価に見えがちです。公式の定義では、どれにも当たりません。 この記事は、Folkbench が欠損値をどう扱うか、公開ゲートが何を要求するか、そしてサンプル窓が数値の一部である理由を整理します。新しい実測ではなく、公開されている評価方法と FAQ の読み方です。 以下の規則の出典は、評価方法とエビデンス（最終確認日 2026年11月16日）とよくある質問（最終確認日 2026年10月18日）です。 FAQ は次のように述べています。公開価格、公式参考価格、稼働率のサンプリングは、それぞれ別の事実です。実測の稼働率には公開済みのサ...",
+    "url": "https://zenn.dev/folkbench/articles/19d8c57e3cb00e",
+    "published_at": "2026-12-01T02:12:28+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "quantGAIクオンツプラットフォームの更新日記-2026-11-29～30",
+    "summary": "QuantG は私が開発している日本株の研究基盤です。システムが「銘柄選びの法則」の候補となる計算式を自動で出し、過去の相場データで本当に効くものかを検証します。合格したものは「法則プール」に収めます。29 日は本番の発掘が最後まで走り切りましたが、プールは空のままでした。操作も煩雑すぎたため、夜のうちに簡素化しました。30 日は発掘を画面上で最初から通しで試し、「引き算」の原則をいくつか決め、導入したばかりの「部分追加」を取り下げました。 「発掘」とは、計算式を書くモデルが銘柄選びの切り口ごとに候補の式を書き、過去の相場データで検証する作業です。28 日の予定では、29 日午前 11 ...",
+    "url": "https://zenn.dev/gzh1994/articles/quantg-diary-20261129-30",
+    "published_at": "2026-12-01T01:53:29+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "PCを閉じても個人開発を進めたい。Codex CloudとDotsで、翌朝GitHubのPRを確認するまで",
+    "summary": "寝る前に「この修正だけ進めておいて」と頼んで、PCを閉じる。翌朝はGitHubのプルリクエスト（PR）を開いて、変更とテスト結果を見る。外出する日も、手元のPCを起動したままにせず、同じように作業を任せられます。\n私が個人開発で使っているのは、Codex Cloudで実装を...",
+    "url": "https://qiita.com/Tachiuo/items/15c32717a47e57d4c37a",
+    "published_at": "2026-12-01T09:17:28+00:00",
+    "source": "qiita_ai"
+  },
+  {
+    "title": "Codexで並列ワークフローを組む：待ち時間を別タスクに変える7つの手順",
+    "summary": "· Codexはもう「コードの補完」ではなく「作業そのものを引き受ける」道具になった。\n· リポジトリを読み、ファイルを書き換え、コマンドを実行し、テストの結果を見て自分で直す。\n· ここまでできるのに、使い方だけが対話時代のまま止まっている人が多い。\n· ひとつのウィンド...",
+    "url": "https://qiita.com/whitemarshall/items/456e98571a24d32e5925",
+    "published_at": "2026-12-01T09:13:47+00:00",
+    "source": "qiita_ai"
+  },
+  {
+    "title": "Gemini 4 Hydrogen vs Claude Sonnet 5.5：ベンチマーク7勝とTerminal-Bench 63.9%の棲み分け",
+    "summary": "軽量高速モデルの世代交代が進む中、直近で比較対象として挙がりやすいのが Gemini 4 Hydrogen と Claude Sonnet 5.5 です。モデルカードの数値とコミュニティの検証結果を並べると、単純な優劣ではなく「どの処理レイヤーに置くか」の基準がはっきり見え...",
+    "url": "https://qiita.com/yoxi957/items/6092c5bae1ac5089e538",
+    "published_at": "2026-12-01T09:10:29+00:00",
+    "source": "qiita_ai"
+  },
+  {
+    "title": "Meta Museにrm -rf /を試した実験、返事は「生きてます、はろー。」",
+    "summary": "📰 今日の注目記事\n元記事：Meta Museに rm -rf / を試してみた顛末――返ってきたのは「生きてます、はろー。」（x.com）\n\nXの投稿。投稿者はkenmaz。「Meta Museを一旦 rm -rf / してみた結果」と題して、スクリーンショット...",
+    "url": "https://qiita.com/pitaspot/items/6205fb3e86b6879aef81",
+    "published_at": "2026-12-01T09:04:32+00:00",
+    "source": "qiita_ai"
+  },
+  {
+    "title": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
+    "summary": "SpaceXSI brings Cursor and its existing AI coding tools together under the new Grok Build brand. The desktop app gets a completely rewritten Agents Window, multiplayer projects, and computer use. The company also announces plans to expand computing capacity to more than 10 GW and launch its first St",
+    "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
+    "published_at": "2026-11-30T20:00:35+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "OpenAI would rather have no superintelligence than one that takes control from humanity",
+    "summary": "OpenAI is calling for common standards in developing superintelligence. The company proposes adjustable capability caps and proof of safety before crossing specific thresholds. Sam Altman, Greg Brockman, and OpenAI say they would rather forgo superintelligence \"than build it in a way that surrenders",
+    "url": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/",
+    "published_at": "2026-11-30T19:38:08+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers",
+    "summary": "Anthropic's Claude discovered a vulnerability in lattice-based post-quantum encryption, according to cryptography researcher Nadim Kobeissi. The flaw affects ML-KEM, Falcon, and ML-DSA. The result only concerns quantum computers for now. The article Anthropic reportedly used Claude to find a potenti",
+    "url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
+    "published_at": "2026-11-30T19:10:31+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
+    "summary": "Anthropic is delaying pretraining of its next generation of models by at least six weeks and reassigning more than 100 employees to safety teams. At the same time, CEO Dario Amodei is pushing for a binding AI law that would give the government the power to block model releases and impose a mandatory",
+    "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
+    "published_at": "2026-11-30T14:55:18+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Clearing an accused author took early drafts, emails, and interviews after an AI detector got it wrong",
+    "summary": "After The Atlantic published allegations that his work was AI-generated, the Caine Prize committee investigated and cleared author Simbarashe Kundizeza. The committee didn't rely on AI detection tools like Pangram to reach its conclusion. Instead, the panel examined metadata, timestamps from early d",
+    "url": "https://the-decoder.com/clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detector-got-it-wrong/",
+    "published_at": "2026-11-30T14:23:14+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Amazon starts rolling out AI office tools in December, betting AI will take over most document work",
+    "summary": "AWS is launching its own AI office tools for documents, spreadsheets, and presentations. The article Amazon starts rolling out AI office tools in December, betting AI will take over most document work appeared first on The Decoder .",
+    "url": "https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/",
+    "published_at": "2026-11-30T13:57:13+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027",
+    "summary": "Amazon plans to sell its own AI chips directly to other companies to compete with Nvidia, AMD, and Google. The article Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027 appeared first on The Decoder .",
+    "url": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/",
+    "published_at": "2026-11-30T13:56:35+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
+    "summary": "US philosopher Thomas Nagel, known for his essay \"What Is It Like to Be a Bat?\", calls any attribution of consciousness to AI systems \"just ridiculous.\" The 89-year-old considers Anthropic's concern for Claude's well-being \"completely idiotic.\" Data centers share nothing with biological nervous syst",
+    "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
+    "published_at": "2026-11-29T14:00:22+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+    "summary": "Several users accused Anthropic's Claude of intentionally sabotaging AI coding tasks. An independent study across 295 test sessions found no evidence of that, and Claude did more work when given AI context. Anthropic acknowledged that earlier hidden safeguards were a mistake and blamed the odd behav",
+    "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+    "published_at": "2026-11-29T12:37:38+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+    "summary": "Black Friday was the busiest day yet for AI shopping agents, according to Stripe data. Transaction volume rose 36 percent from the previous record, while spending nearly doubled week over week. One-third of shoppers used an AI agent for the first time. The article Some shoppers let AI agents spend m",
+    "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+    "published_at": "2026-11-29T11:12:57+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "You have Santa’s permission to grab $220 off this 65-inch Roku 4K TV at Best Buy for Cyber Monday",
+    "summary": "Best Buy has a huge Cyber Monday deal on this 65-inch Roku TV that'll save you $220 off — even Santa thinks you should grab it at this low price.",
+    "url": "https://www.syracuse.com/shopping/2026/11/you-have-santas-permission-to-grab-220-off-this-65-inch-roku-4k-tv-at-best-buy-for-cyber-monday.html",
+    "published_at": "2026-11-30T21:42:00+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "You have Santa’s permission to grab $220 off this 65-inch Roku 4K TV at Best Buy for Cyber Monday",
+    "summary": "Best Buy has a huge Cyber Monday deal on this 65-inch Roku TV that'll save you $220 off — even Santa thinks you should grab it at this low price.",
+    "url": "https://www.cleveland.com/shopping/2026/11/you-have-santas-permission-to-grab-220-off-this-65-inch-roku-4k-tv-at-best-buy-for-cyber-monday.html",
+    "published_at": "2026-11-30T21:42:00+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "You have Santa’s permission to grab $220 off this 65-inch Roku 4K TV at Best Buy for Cyber Monday",
+    "summary": "Best Buy has a huge Cyber Monday deal on this 65-inch Roku TV that'll save you $220 off — even Santa thinks you should grab it at this low price.",
+    "url": "https://www.pennlive.com/shopping-deals/2026/11/you-have-santas-permission-to-grab-220-off-this-65-inch-roku-4k-tv-at-best-buy-for-cyber-monday.html",
+    "published_at": "2026-11-30T21:42:00+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "You have Santa’s permission to grab $220 off this 65-inch Roku 4K TV at Best Buy for Cyber Monday",
+    "summary": "Best Buy has a huge Cyber Monday deal on this 65-inch Roku TV that'll save you $220 off — even Santa thinks you should grab it at this low price.",
+    "url": "https://www.al.com/shopping/2026/11/you-have-santas-permission-to-grab-220-off-this-65-inch-roku-4k-tv-at-best-buy-for-cyber-monday.html",
+    "published_at": "2026-11-30T21:42:00+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "You have Santa’s permission to grab $220 off this 65-inch Roku 4K TV at Best Buy for Cyber Monday",
+    "summary": "Best Buy has a huge Cyber Monday deal on this 65-inch Roku TV that'll save you $220 off — even Santa thinks you should grab it at this low price.",
+    "url": "https://www.masslive.com/shopping-deals/2026/11/you-have-santas-permission-to-grab-220-off-this-65-inch-roku-4k-tv-at-best-buy-for-cyber-monday.html",
+    "published_at": "2026-11-30T21:42:00+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "You have Santa’s permission to grab $220 off this 65-inch Roku 4K TV at Best Buy for Cyber Monday",
+    "summary": "Best Buy has a huge Cyber Monday deal on this 65-inch Roku TV that'll save you $220 off — even Santa thinks you should grab it at this low price.",
+    "url": "https://www.silive.com/shopping-deals/2026/11/you-have-santas-permission-to-grab-220-off-this-65-inch-roku-4k-tv-at-best-buy-for-cyber-monday.html",
+    "published_at": "2026-11-30T21:42:00+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "You have Santa’s permission to grab $220 off this 65-inch Roku 4K TV at Best Buy for Cyber Monday",
+    "summary": "Best Buy has a huge Cyber Monday deal on this 65-inch Roku TV that'll save you $220 off — even Santa thinks you should grab it at this low price.",
+    "url": "https://www.lehighvalleylive.com/shopping/2026/11/you-have-santas-permission-to-grab-220-off-this-65-inch-roku-4k-tv-at-best-buy-for-cyber-monday.html",
+    "published_at": "2026-11-30T21:42:00+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "You have Santa’s permission to grab $220 off this 65-inch Roku 4K TV at Best Buy for Cyber Monday",
+    "summary": "Best Buy has a huge Cyber Monday deal on this 65-inch Roku TV that'll save you $220 off — even Santa thinks you should grab it at this low price.",
+    "url": "https://www.oregonlive.com/shopping-deals/2026/11/you-have-santas-permission-to-grab-220-off-this-65-inch-roku-4k-tv-at-best-buy-for-cyber-monday.html",
+    "published_at": "2026-11-30T21:42:00+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "You have Santa’s permission to grab $220 off this 65-inch Roku 4K TV at Best Buy for Cyber Monday",
+    "summary": "Best Buy has a huge Cyber Monday deal on this 65-inch Roku TV that'll save you $220 off — even Santa thinks you should grab it at this low price.",
+    "url": "https://www.mlive.com/shopping/2026/11/you-have-santas-permission-to-grab-220-off-this-65-inch-roku-4k-tv-at-best-buy-for-cyber-monday.html",
+    "published_at": "2026-11-30T21:42:00+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "SpaceX Taps Bloom Energy for $24 Billion Texas Data Center, Shares Soar",
+    "summary": "SpaceX plans a $24B Texas data center powered by 4.3GW of Bloom fuel cells. Bloom Energy stock soars.",
+    "url": "https://www.benzinga.com/trading-ideas/movers/26/11/63730245/spacex-taps-bloom-energy-for-24-billion-texas-data-center-shares-soar",
+    "published_at": "2026-11-30T21:40:37+00:00",
+    "source": "newsdata"
+  }
+]
