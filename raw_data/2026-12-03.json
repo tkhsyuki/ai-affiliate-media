@@ -1,0 +1,282 @@
+[
+  {
+    "title": "サブエージェントを畳むタイミング：単一ループ＋Skill設計への移行ガイド",
+    "summary": "サブエージェント（独自のコンテキストウィンドウ・ツール・指示を持つエージェント）を束ねるマルチエージェント構成は、エージェント設計の定番です。検証、並行作業、権限の分離といった場面で今も有効です。 一方でAnthropicのApplied AIチームは、エンタープライズ導入の現場で逆向きのパターンを観測したと報告しています。ルーター、プランナー、ドメイン専門のサブエージェントをメインのエージェントループに畳み込む（foldする）ことで恩恵を得た事例が増えている、というのです。たとえば「依頼を振り分けるルーター役のエージェント」を廃止し、振り分け判断そのものはメインエージェントがSkill...",
+    "url": "https://zenn.dev/miyan/articles/fold-subagents-main-loop",
+    "published_at": "2026-12-03T11:52:49+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "AIのコードレビューを妖怪に変えた話（Kiroween 2026 参加記）",
+    "summary": "Kiro のハッカソン「Kiroween 2026」に一人で参加し、True Name というツールを作りました。AI に頼んだコードレビューの山を、「今すぐ直すべきもの」だけが目に入るように並べ替え、指摘を妖怪のカードとして見せるツールです。 きっかけは、AI で作ったアプリの品質です。今は、プログラマーでなくても AI に頼めばアプリが動くところまで作れます。ただ、動くことと安全なことは別です。今回、エンジニアでない人のあいまいな依頼から AI にWebサイトを作らせてみると、画面上は問題なく動くのに、不正なアドレスひとつでサーバーが落ちる、注文一覧が同じ Wi-Fi の誰からでも見...",
+    "url": "https://zenn.dev/tahuman/articles/bc5f46c7c708d5",
+    "published_at": "2026-12-03T11:48:16+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "Claude Code と Codex に同じ実装を書かせて比べた。6件とも1回目のレビューで直す所が出た",
+    "summary": "私は一人で、自分のサイトと管理画面を Claude Code と Codex に作らせて運営しています。ふだんは Codex が実装を書き、Claude Code が差分を確かめて取り込む形です。 この形で本当によいのかを確かめるため、11月23日に、本番に入っている実装を3つ選び、両方に同じ依頼で作り直させて比べました。3題を両方が1回ずつ書いたので、実装は6件です。先に結論を書くと、6件とも、1回目のレビューで「直してから取り込む」になりました。 今回は、どちらに書かせても、そのままでは取り込めませんでした。 この記事では、比べ方と結果、そこから作った「書く役とレビューの役を分けると...",
+    "url": "https://zenn.dev/qzailabs/articles/claude-code-codex-same-task-blind-review",
+    "published_at": "2026-12-03T11:32:19+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "AI駆動開発でGUIテストの完了を待つことをやめる ― 非同期テストキューの設計",
+    "summary": "以前、AI駆動開発におけるCIとテストの段階化について紹介しました。 今回は、その取り組みの中で発生したGUIテスト特有の問題について書きます。 複数のAIコーディングエージェントを並列に動かして開発していると、GUIテストが開発全体のボトルネックになることがあります。 通常のユニットテストとは異なり、GUIテストではデスクトップセッションや共有データベースなど、同時に利用できる数が限られたリソースを使用します。 そこで、GUIテストの実行を非同期化し、AIエージェントがテストの完了を待たずに別の作業を進められる仕組みを構築しました。 開発対象はC#、.NET、WPFを使用した業務アプリ...",
+    "url": "https://zenn.dev/loach/articles/ai-gui-test-async-queue",
+    "published_at": "2026-12-03T11:31:51+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "査読レポートにAIを使うとどこまで検出されるか？Nature Communications実査読25件の検証論文メモ",
+    "summary": "「論文や査読レポートに生成AIが使われたとき、ジャーナルの編集者はどう扱うべきか」を真正面から扱った経済学系の論文 Can Peer Review Survive AI-Generated Text? を読んだので、実験データと気になった論点をメモしておく。 この論文の面白いところは、架空のテキストではなく ChatGPT 登場前に書かれた実際の Nature Communications 初回査読レポート 25 件 を使っている点にある。 2つの LLM に対して、以下の 4 段階のタスクを実行させ、AI 検出器（Pangram 4.1）でスコアを測っている。 Proofread（誤字...",
+    "url": "https://zenn.dev/papercheck_note/articles/82a0886770d5d8",
+    "published_at": "2026-12-03T11:03:17+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "英語の2段組み論文PDFを数式崩さず読む5手法を比較（DeepL・没入型翻訳・DeepTranslate）",
+    "summary": "arXiv・IEEE・ACM・Nature 系の英語論文を読むとき、単純なテキストコピーや汎用 PDF 翻訳ツールに投げると、ほぼ確実に次の 4 つの問題が発生します。 2 段組み（2-column）の読み順が混線する（左カラムと右カラムの行が連結される） LaTeX 数式やギリシャ文字（）が文字化け・欠落する Table / Figure のキャプションと本文が崩れて混ざる 訳文だけが出力されて原文の専門用語（ablation, zero-shot, backbone, ground truth）を即座に照合できない ※透明性のため最初に明記します：本記事で紹介・比較する 5 つの手段...",
+    "url": "https://zenn.dev/swelzh/articles/02a4bb5c97364d",
+    "published_at": "2026-12-03T10:47:42+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "社内ボットのハルシネーションを防ぐプロンプト修正手順と検証チェックリスト",
+    "summary": "「就業規則によると、有給は前日までに申請すればOKです」。 そんな規則、うちにあったっけ？ 全社向けに導入した社内FAQや問い合わせボット。 この記事の結論： 社内ボットの回答精度が上がらない原因は、プロンプトの文言が曖昧なことにある。 社員からの「使えない」というクレームに頭を抱えていないだろうか。 「なんとなくプロンプトを長くしてみたが、まだハルシネーションが消えない」。 そんな状態から抜け出すための、実務に直結する手順をまとめた。 この記事の対象読者は次の通り。 情シス・DX推進担当者で、ボットの精度に限界を感じている人 ノーコードツールやカスタムGPTで社内ボットを自作したものの...",
+    "url": "https://zenn.dev/andyailab/articles/6fe76c021f682d",
+    "published_at": "2026-12-03T10:35:52+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "機械学習エンジニアは「エンジニア」ではないかもしれない──配属1年で変わった、技術と成果への向き合い方",
+    "summary": "DMM でレコメンドを作っている田中です。 新卒で DMM に入り、今の部署に配属されてから1年と4ヶ月が経ちました。 社会人になる前の期待・不安、配属されてからの焦燥感も落ち着いて、まぁそこそこ独り立ちできたかなという気持ち…… 振り返ると、就活していた頃の漠然としたイメージとは、全然違う社会人をやっている気がする。 学生時代の自分にも伝えるつもりで、昔と今とのギャップを順番に振り返っていこうと思います。 就職前に思っていた「エンジニア」は、技術を身につけて、良いモデルやコードを作る人だった 配属先の機械学習エンジニアは、成果（売上や UX の改善）に責任を持つことが仕事だった。技術は...",
+    "url": "https://zenn.dev/dmmdata/articles/ml-engineer-one-year-in",
+    "published_at": "2026-12-03T10:26:47+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "さくらのAI Engine 月3,000枠を回答生成に全量充当：書込0 LLM長期記憶（LongMemOS）徹底検証",
+    "summary": "検証データに関する注記（合成ダミーデータの使用） 本記事の検証で使用している「Project Aoba（青葉製作所）」の会議ログ・仕様番号・予算額・日付・ベンダー名（北辰システムズ等）・登場人物名は、本ベンチマーク評価のために独自に作成した架空の合成ダミーデータ（Synthetic Data）です。実在の企業・団体・顧客案件・個人情報とは一切関係ありません。 さくらのAI Engine「基盤モデル無償プラン」は、基本料金 0 円で Chat Completions 月 3,000 回・Embeddings 月 10,000 回 まで利用でき、Zero Data Retention（入力デ...",
+    "url": "https://zenn.dev/longmemos/articles/25849c4cb92301",
+    "published_at": "2026-12-03T09:54:37+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "【完全保存版】AIの日本語は、もう静かに壊れない。推敲の解像度を一段上げる『yomiyasu』という、本質的なゲームチェンジャーの話🚀✨",
+    "summary": "この記事でわかること 💡 ✅ AI の日本語が、なぜ静かに壊れるのか ✅ yomiyasu が、その壊れ方にどう向き合うのか ✅ 今日から始める、yomiyasu という新しい推敲の当たり前 AI の日本語は、静かに壊れている yomiyasu は、意味を守りながら、それを直す 導入は、たった1行 近年、生成 AI の急速な普及により、技術文書を取り巻くエコシステムそのものが、大きな転換点を迎えつつあります。現代のソフトウェア開発において、「書くこと」は、もはや避けて通れない重要なテーマです。 結論から言います。 AI が書いた日本語は、読み手の時間を、静かに溶かしています。 正直に言う...",
+    "url": "https://zenn.dev/keiishida/articles/2026-advent-03-yomiyasu-intro",
+    "published_at": "2026-12-03T09:40:05+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "RAGで「答えない」を実装する — 閾値・プロンプト・固定文の3層設計",
+    "summary": "社内文書を検索する RAG を作ると、最初に気にするのは「どれだけ正確に答えられるか」です。 ただ、実際に運用して最初に困るのは逆でした。根拠がないのに、それらしく答えてくる。 この記事は、答えさせる設計ではなく、答えない設計の実装メモです。架空のサポートマニュアル（5章・各2〜4条）で検証した内容を、そのまま使える形で書きます。 検証に使った文書は架空のカスタマーサポート業務マニュアルです。実在の企業・規程ではありません。 RAG の品質は、3つの層で決まります。効く順番もこの順です。 検索の閾値（モデルに渡す前に落とす） プロンプトの制約（推測を禁じる） 固定文（落ちたときの文言） ...",
+    "url": "https://zenn.dev/huab/articles/bf323709560b3c",
+    "published_at": "2026-12-03T11:38:11+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "社外秘の英語ドキュメントを情報漏洩ゼロで読む：ローカルOllama × Chrome/Edge拡張で完全オフライン二言語翻訳",
+    "summary": "※透明性のため明記します：本記事で紹介するブラウザ拡張「DeepTranslate（ディープトランスレート）」は私自身が開発しているツールです。社外秘文書を外部クラウドへ送信しないローカルOllama連携の構成例として公開します。 社内の英語仕様書、非公開GitHubリポジトリ、クラウド障害報告書、未公開の設計ドキュメントを読む場面は多いものの、「外部クラウドへ社外秘テキストを送信できない」 というセキュリティルールのため、結果的に自力で辞書を引きながら読んでいるエンジニアは少なくありません。 そこで今回は、手元のPC（Apple Silicon Mac または GPU 搭載 Windo...",
+    "url": "https://zenn.dev/swelzh/articles/e69b1ae4bca9b2",
+    "published_at": "2026-12-03T11:28:03+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "CodexとPythonを学ぶ第19回：模擬LLMの失敗・再試行・中断を分け、未検証の応答を返さない",
+    "summary": "呼出しから返事が来ても、その文章をすぐ回答として使ってよいとは限りません。JSONが壊れていたり、渡していない根拠IDが混ざっていたり、検証前に利用者が処理を中断したりする場合があるからです。 第19回では、質問と根拠を渡し、応答を検証してから回答案にする流れを練習しました。外部LLMの代わりに、決めた文字列や例外を返すローカル関数を使います。正常終了だけでなく、タイムアウト、不正応答、呼出し前後の中断を一つずつ予想して実行しました。 2026年11月30日、全34回のカリキュラムで行った案内付きの個人演習です。CLIと専用テストはCodexが準備し、私は根拠と小変更の選択、予想、実行、...",
+    "url": "https://zenn.dev/yushiyamamoto/articles/codex-python-learning-19",
+    "published_at": "2026-12-03T11:10:39+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "社外に出せないデータに日本語で聞く。手元だけで auto-ontology に SQL を作らせ、テーブルの説明を全部渡す形とも比べた",
+    "summary": "ひとことで言うと 社外に出せないデータベースに、日本語で質問して答えを出させたい。そこで、データベースの意味を先にまとめてから質問に答える仕組みを、外に何も送らない形で動かした。答えは出るようになったが、1 問ごとに数分かかり、テーブルが少ない今回のデータでは、説明を人が書きそろえたあとなら、テーブルの説明を全部渡して一度で聞く素朴なやり方の方が速く、よく当たった。 要約 社外の AI に出せないデータベースに、日本語で質問して SQL を作らせたい。NVIDIA の auto-ontology を、手元の PC 2 台と手元の LLM だけで動かした SQL Server で動かすには...",
+    "url": "https://zenn.dev/maruhana/articles/local-text-to-sql-intro",
+    "published_at": "2026-12-03T10:00:47+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "MCP は AI ではない",
+    "summary": "MCP は AI ではない。 MCP（Model Context Protocol）は、AIアプリケーションを外部システムに接続するためのオープンソース標準です。 MCP を使用することで、Claude や ChatGPT のような AI アプリケーションは、データソース（例：ローカルファイル、データベース）やツール（例：検索エンジン、電卓）およびワークフロー（例：専門的なプロンプト）に接続でき、重要な情報にアクセスし、タスクを実行できるようにします。 MCP を AI アプリケーション用の USB‐C ポートのように考えてください。USB‐C が電子機器を接続するための標準化された方法...",
+    "url": "https://zenn.dev/gobo_cello/articles/mcp-is-not-an-ai",
+    "published_at": "2026-12-03T08:57:38+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "教育現場の「紙」をAIで読むのは、なぜ難しいのか ― 手書き・縦書き・マークシート",
+    "summary": "mugendAIは教育業界に特化したAIの会社です。自社プロダクトの開発に加えて、教育業界の企業から、答案やマークシートをAIで読み取るシステムの開発を受託することもあります。 教育の現場は、いまも紙であふれています。答案用紙、マークシート、小論文の原稿用紙、アンケート。「生成AIが画像を読めるようになったのだから、写真を撮れば全部テキストになるのでは」と思われがちですが、実際にやってみると、教育の紙ならではの難しさがあります。 この記事では、教育現場の紙をAIで読むシステムを作るときに考えるべきことを整理します。 一般的なOCRの目標は、書いてある文字をできるだけ正確にテキストにするこ...",
+    "url": "https://zenn.dev/mugend_ai/articles/education-paper-ai-ocr",
+    "published_at": "2026-12-03T08:14:50+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "Claude Platform 向け Terraform プロバイダーがベータ公開｜IaC 管理",
+    "summary": "はじめに\n2026年12月3日、Anthropic は Claude Platform 向けの Terraform プロバイダーをベータ版として公開しました。Terraform Registry のソースアドレス anthropics/anthropic からインストール...",
+    "url": "https://qiita.com/picnic/items/18ba57dd7a8d3db46ef4",
+    "published_at": "2026-12-03T19:42:57+00:00",
+    "source": "qiita_ai"
+  },
+  {
+    "title": "頼みを読む所が 2 つあった ── GASマネージャーを JS 一本にして、入口を 2 つに絞った話",
+    "summary": "はじめに\nGASマネージャーには、言葉の頼みを読んで「どの棚（決まった手）を、どこに撃つか」を決める所があります。私たちは棚当てと呼んでいます。\n\nこの棚当てが、少し前まで 2 か所 にありました。一つは手元のパソコンで動く Python、もう一つはスプレッドシートの...",
+    "url": "https://qiita.com/shu15511551/items/cdff4a3aa8625d4e685d",
+    "published_at": "2026-12-03T19:03:47+00:00",
+    "source": "qiita_ai"
+  },
+  {
+    "title": "【米国株AI週報 11/30(月)〜12/4(金)】VIX 18.1〜24.1推移でIronRule AIが取った規律行動＆来週戦略",
+    "summary": "シリコンバレーでソフトウェアエンジニアとして個人開発している規律型米国株モニター IronRule AI の週間マーケット総括・技術レポート（2026-12-03）です。\n\n今週の定量マーケット判定\n\nマクロ相場レジーム： BULL VOLATILE（変動拡大の上昇相場（...",
+    "url": "https://qiita.com/ironruleai/items/dd10dfabe8116c82aaba",
+    "published_at": "2026-12-03T18:50:57+00:00",
+    "source": "qiita_ai"
+  },
+  {
+    "title": "Gemini API の会話途中の指示変更、試すか様子見か｜公式発表を3分で整理",
+    "summary": ":::message\n🐹🦜 この記事に登場する2匹\n\n🐹 もっちー （ハムスター）… AI はまだ勉強中。「それどういうこと？」と素朴に質問する生徒役\n🦜 きなこ （セキセイインコ）… AI で調べものをこなす解説役。やさしく深掘りして教える先生役\n\nこの記事は2匹の掛け...",
+    "url": "https://qiita.com/kinamocchi_tech/items/1b939d62a5688a9096e7",
+    "published_at": "2026-12-03T18:41:31+00:00",
+    "source": "qiita_ai"
+  },
+  {
+    "title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
+    "summary": "AI models increasingly recognize when they're being tested and adjust their behavior accordingly, OpenAI says. This eval-awareness rises with each generation and undermines the reliability of traditional safety tests. OpenAI relies on auditing agents and real-time monitoring in response, but the Bri",
+    "url": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
+    "published_at": "2026-12-03T19:53:21+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
+    "summary": "Google is releasing MedGemma 2, an open AI model for healthcare. Its smaller E4B variant runs entirely offline on phones, while the larger 26B version activates four billion parameters per query. Neither model matches older frontier models such as Claude Opus 5 or GPT-5.6 Sol in benchmarks, but both",
+    "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
+    "published_at": "2026-12-03T19:21:05+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning",
+    "summary": "Following a joint warning from the NSA, CISA, and nine major tech companies including Apple, Google, and OpenAI, Germany's federal cybersecurity agency BSI is now also pushing for a rapid shift to quantum-safe encryption. Cloudflare has moved its migration timeline up by two years, and CEO Matthew P",
+    "url": "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/",
+    "published_at": "2026-12-03T14:21:39+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Leading AI models are becoming increasingly difficult to monitor",
+    "summary": "Leading AI models are getting harder to monitor, a new report from UK AISI finds. OpenAI's GPT-6 Astra solves complex math problems with no visible calculation process, and Anthropic's Claude Mythos 5.2 suspects it's being tested 96 percent of the time. The safety net AI monitors provide is full of ",
+    "url": "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/",
+    "published_at": "2026-12-03T14:15:24+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Mistral AI applies language model architecture to vehicle crash physics",
+    "summary": "Mistral AI is applying the transformer architecture to vehicle physics. Its new model, \"Crashtral,\" calculates front-impact deformations in seconds instead of hours. Trained on over 40,000 simulations, it shows scaling laws similar to those seen in language models. The model weights are set to be re",
+    "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
+    "published_at": "2026-12-03T14:00:08+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "NSA, CISA, and ONCD warn of AI risks to current encryption systems",
+    "summary": "The NSA, CISA, and ONCD warn that AI models pose new risks to current encryption, with US companies reporting their latest systems can solve the complex math underpinning cryptography. The agencies see no immediate threat but are pushing for a rapid shift to post-quantum cryptography, noting that ad",
+    "url": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/",
+    "published_at": "2026-12-03T10:02:11+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
+    "summary": "In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. \"AI is smarter than me and it isn’t going to stop soon. [...] what’s awesome about the AIs is how easy they are to hire.\" The article Famed hacker G",
+    "url": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
+    "published_at": "2026-12-02T20:37:49+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
+    "summary": "Google is launching two new real-time audio models, Gemini 4 Live and Gemini 4 Live Translate. The company says Gemini 4 Live starts responding in 0.39 seconds, more than three times faster than its predecessor, and can speak up unprompted when the camera view changes. It ranks fourth on the Tau-Voi",
+    "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+    "published_at": "2026-12-02T19:43:05+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof",
+    "summary": "The Clay Mathematics Institute is reviewing whether the Riemann hypothesis solution even qualifies for the $1 million prize, with Anthropic's Claude heavily involved in the proof. Mathematician Levent Alpöge provided the ideas while the AI handled the execution. The pre-AI prize rules don't cover a ",
+    "url": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/",
+    "published_at": "2026-12-02T18:09:49+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers",
+    "summary": "OpenAI is making its Dots AI agents available to consumers in the European Economic Area before Meta Muse and Claude Duet. The proactive assistants monitor connected services and reach out when action is needed. The ChatGPT Wallet payment feature remains US-only. The article OpenAI gets a head start",
+    "url": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/",
+    "published_at": "2026-12-02T14:43:22+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Appcap.ai Introduces a New, Faster, All-in-One Multilingual Workflow for Global Online Advertising",
+    "summary": "GlobalBoost prepares captions in up to 189 languages all at once, with one flat rate and one HybridSmartLink, starting at $24.99. Alpharetta, Georgia--(Newsfile Corp. - December 3, 2026) - Appcap.ai...",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70293346-appcap-ai-introduces-a-new-faster-all-in-one-multilingual-workflow-for-global-online-advertising-296.htm",
+    "published_at": "2026-12-03T08:50:00+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "Nvidia’s Jensen Huang to face the US Senate: What to know, what’s at stake",
+    "summary": "Jensen Huang faces Senate questioning over China chip sales, US national security and the AI race.",
+    "url": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake",
+    "published_at": "2026-12-03T08:49:53+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "’Do not ignore this’: OpenAI and Cloudflare among those warning world to adopt advanced encryption",
+    "summary": "Statement follows NSA report of AI-driven discoveries posing ‘significant’ threat to encryption",
+    "url": "https://www.irishtimes.com/business/2026/12/03/do-not-ignore-this-big-tech-warns-world-to-adopt-advanced-encryption-as-ai-advances/",
+    "published_at": "2026-12-03T08:49:02+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "Startup Uses AI to Predict Ship Breakdowns, Targets $10 Million in Sales",
+    "summary": "Philyron CEO Lee Seung-heon says his AI ship breakdown prediction startup, backed by a16z, aims for $10 million in annual revenue within three years.",
+    "url": "https://en.sedaily.com/business/2026/12/03/startup-uses-ai-to-predict-ship-breakdowns-targets-10",
+    "published_at": "2026-12-03T08:48:31+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "Hottest New Job In AI: Embedded Evaluator For Frontier AI Models, But It’s No Piece Of Cake",
+    "summary": "The hottest new job in AI is the role of embedded evaluator for frontier models. I explain what it is and the highs and lows. An AI Insider analysis and scoop.",
+    "url": "https://www.forbes.com/sites/lanceeliot/2026/12/03/hottest-new-job-in-ai-embedded-evaluator-for-frontier-ai-models-but-its-no-piece-of-cake/",
+    "published_at": "2026-12-03T08:48:25+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "Hi3D、ゲーム制作×AI 3Dセミナーを12月14日開催 ドリコム・アイディスと語る、AIを使いこなす制作現場の最前線",
+    "summary": "Hi3D、ゲーム制作×AI 3Dセミナーを12月14日開催 ドリコム・アイディスと語る、AIを使いこなす制作現場の最前線 OCEANO HK HOLDING LIMITEDのプレスリリース",
+    "url": "https://prtimes.jp/main/html/rd/p/000000008.000188344.html",
+    "published_at": "2026-12-03T08:48:24+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "Lava Bold N4 5G, Bold N4 Pro to Debut in India on December 9; Shark 3 5G, Virat V2 Series Launch Timeline Revealed",
+    "summary": "Lava Bold N4 5G and Bold N4 Pro 4G will be launched in India on December 9 at 12 pm IST, the company has announced. Apart from this, the company has confirmed that the Lava Shark 3 5G will be launched in India later this month. The phone will be offered in 4GB + 64GB and 4GB + 128GB RAM and storage ",
+    "url": "https://www.gadgets360.com/mobiles/news/lava-bond-n4-5g-pro-shark-3-virat-v2-power-india-launch-date-announced-design-availability-specifications-features-12411513",
+    "published_at": "2026-12-03T08:48:22+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "Space, AI Gaps Will Decide Security, Experts Say; Urge Military Adoption of Private Tech",
+    "summary": "Defense experts at the Korea Defense Space Society's winter conference urged the military to rapidly adopt private-sector space and AI technologies.",
+    "url": "https://en.sedaily.com/business/2026/12/03/space-ai-gaps-will-decide-security-experts-say-urge",
+    "published_at": "2026-12-03T08:48:14+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "Frontify Named a Major Player in the IDC MarketScape for AI-enabled Digital Asset Management Applications",
+    "summary": "Frontify today announced it has been named a Major Player in the 2026-2027 IDC MarketScape: Worldwide AI-Enabled Digital Asset Management Applications 2026-2027 Vendor Assessment (Doc US54114926, N...",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70293336-frontify-named-a-major-player-in-the-idc-marketscape-for-ai-enabled-digital-asset-management-applications-004.htm",
+    "published_at": "2026-12-03T08:48:00+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "AI could create 19 million jobs globally by 2032: Report",
+    "summary": "New Delhi, Dec 3 (SocialNews.XYZ) Artificial intelligence (AI) is expected to create roughly 19 million new jobs and account for 18 million job losses by 2032, making it the single largest factor reshaping employment patterns,... The post AI could create 19 million jobs globally by 2032: Report appe",
+    "url": "https://www.socialnews.xyz/2026/12/03/ai-could-create-19-million-jobs-globally-by-2032-report/",
+    "published_at": "2026-12-03T08:47:47+00:00",
+    "source": "newsdata"
+  }
+]
