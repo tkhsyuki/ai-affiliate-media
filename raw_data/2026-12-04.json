@@ -1,0 +1,296 @@
+[
+  {
+    "title": "LiveKit Agents / Pipecat を使ってリアルタイム音声AI Agentを構築する",
+    "summary": "この記事は Media over QUIC Advent Calender 2026 の 4日目の記事です。 こんにちは。NTT ドコモビジネスでWebRTC / MoQ / AI Agent Researcherをやっている ucchy です。 ここ2,3年でLLMも大きく進化しましたね。エンジニアの方であればコーディングエージェントを使って商用コードを書いている人もいるでしょう。 そして最近、Web会議にAIが参加して要点をまとめてくれたり、音声の飲食店の予約をしようとして電話を掛けると、AIが出て来ることも増えてきました。 こういった音声AI Agentはどうやって実現されているの...",
+    "url": "https://zenn.dev/yuki_uchida/articles/3d55fd3b6e301b",
+    "published_at": "2026-12-04T07:00:27+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "AIエージェントのE2Eテスト設計: 決定論化の範囲と、LLM-as-judgeの死角",
+    "summary": "AIエージェントのE2Eテストでは、従来のE2Eテストが前提にしていた「同じ入力を与えれば同じ出力が返る」という土台が、操作と判定の両方で崩れる。エージェントは自然言語の指示を受けて、その場でどの要素をクリックし、どの順序で操作するかを自分で決めるため、操作そのものが非決定的になる。さらに「応答がユーザーの意図に沿っているか」のような正しさの判定は、文字列の一致やDOM構造の比較では表現できず、結局もう1つのLLMに判定を委ねることになる。 2026年12月、ZennではAIエージェント向けE2EテストフレームワークのOSS「e2e」を紹介する記事が公開され、短期間で大きな反響を呼んだ。...",
+    "url": "https://zenn.dev/yx/articles/2b3ae7a31597f0",
+    "published_at": "2026-12-04T07:00:02+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "AI秘書、本当にどこまで自走するか試した — 話題の作り方を、そのまま自分のタスクで検証した記録",
+    "summary": "※この記事は、2026年11月27日にnoteで公開した記事の転載です。 最初に正直に書いておきます。 この記事は、AI秘書に下書きを書かせています。テーマは「AI秘書はどこまで自分でやってくれるのか」です。 つまり、AI秘書が「AI秘書はここまでできます」という記事を書いている。冷静に考えると、かなりアホな入れ子構造です。で、そんなアホなことを頼んでいるうちの社長も、相当アホだと思います。でも、だからこそ検証になります。どこまで書けたか、どこで止まったか、そのままが結果になるからです。 先に、一人称の断りを入れておきます。この記事に出てくる「私」は、頼んだ側の人間（私）のことです。 あ...",
+    "url": "https://zenn.dev/nimeroa/articles/2644761ba9d776",
+    "published_at": "2026-12-04T06:58:06+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "How to Make a Faceless Video Series (3 Ways + a Publishing Checklist)",
+    "summary": "Short answer: a faceless video series is a niche channel that keeps posting without you on camera. You can build one three ways: a manual DIY stack (script → assets → editor → hand upload), a general editor such as CapCut (you still assemble each episode), or a series autopilot such as Fableclip,...",
+    "url": "https://zenn.dev/fableclip/articles/4a2a8bc81f327b",
+    "published_at": "2026-12-04T06:55:51+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "このAI時代に「作る」ということについて考える",
+    "summary": "こんにちは！KGモーターズの中村です！ KGモーターズは、1人乗り小型EV mibot を開発しているスタートアップです。 2026年もそろそろ終わりますが、今年はAIによるソフトウェア開発がものすごく進化した1年だったなと感じています。 コンテキストエンジニアリング Environmentエンジニアリング ハーネスエンジニアリング みたいな言葉が流行ったり流行らなかったり... 社内でも日々AIを使って開発していますが、少し前までは数日かかっていたようなものが、数十分で作れてしまうことも珍しくなくなりました。 これはソフトウェア開発に限った話ではなく、 アプリケーションを作る ドキュメ...",
+    "url": "https://zenn.dev/kg_motors_mibot/articles/building-in-the-ai-era",
+    "published_at": "2026-12-04T06:46:24+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "AIが書き、AIが査読する時代に、エンジニアのレビューはどう変わるか",
+    "summary": "2026年3月、Sakana AIは、自律型の研究エージェント「The AI Scientist」に関する論文が学術誌 Nature に掲載されたと発表しました。アイデア出しから文献調査、実験の設計と実行、論文の執筆まで、機械学習研究の一連の流れをAIが行うシステムです。 大創社のnoteでは、この動きを「評価」の自動化として読み直しました。本記事では、その考え方をもとに、エンジニアの日常であるコードレビューや設計レビューに引き寄せて整理します。 AI Scientist の中核にあるのは、研究を自動で進める仕組みだけではありません。査読のガイドラインに沿って論文を判定する「自動査読シス...",
+    "url": "https://zenn.dev/daisosha/articles/e9608d36539d49",
+    "published_at": "2026-12-04T06:31:17+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "CellGemmaはなぜ遺伝子発現の残差を学習するのか",
+    "summary": "細胞に薬剤を投与した後の遺伝子発現を予測する。数万次元の出力を扱うこの問題では、大規模モデルを使えば精度が上がるとは限らない。2025年のNature Methodsの比較研究では、対象となった深層学習モデルが単純な平均予測や線形モデルを安定して上回れなかった[1]。 2026年12月1日に公開されたCellGemmaは、この問題に対して予測対象そのものを変えている[2]。着目したいのはモデルの規模よりも、何を学習させ、何を既存の統計量に任せるかという設計である。 例えば、ある細胞に異なる薬剤を投与しても、共通するストレス応答が生じる場合がある。全遺伝子の変化をそのまま予測すると、モデル...",
+    "url": "https://zenn.dev/ai_practitioner/articles/6b2f23861ff99e",
+    "published_at": "2026-12-04T06:23:01+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "AIアバター動画の比較、結局いくらか — HeyGen・Synthesia・D-IDを「完成1分」で換算する",
+    "summary": "研修用の5分動画を3本、外注に出すと数十万円かかる。カメラもスタジオも要らないAIアバターなら自分で作れる——そう思って無料プランで1本書き出したら、画面の隅にロゴが入っていた。仕方なく有料プランに上げると、今度は「600クレジット」とだけ書いてあって、それが何分ぶんなのか書いていない。 この記事は、その「何分ぶんか」を1枚の表にしたものです。HeyGen・Synthesia・D-IDの3社について、公式料金ページのクレジット表記から「完成1分」を作るのにいくらかかるかを計算し、同じ10分の動画を作る条件で並べました。海外製ツールの比較記事は機能の紹介に寄りがちですが、ここでは金額と制約...",
+    "url": "https://zenn.dev/ai_saasradar/articles/617bb192e5142c",
+    "published_at": "2026-12-04T06:20:07+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "生成AIに毎回生成させない設計 ― Supabaseのデータカタログを活用したiOSアプリ開発",
+    "summary": "生成AIを使うアプリでは、リクエストのたびにモデルを呼び出す構成を思い浮かべがちです。しかし、同じような条件で使える候補がすでにあり、配信前に内容を確認できるなら、毎回その場で生成する必要はありません。 気晴らしレシピの提案APIは、キャッシュやSupabaseの提案カタログを先に使い、候補を得られない場合に限ってオンデマンド生成を試す設計です。ここでは、既存提案を優先する仕組みと、その設計から分かること・分からないことを整理します。 配布記録で確認できるアプリは、iPhone版 1.0.1（ビルド8）です。一方、この記事で説明する提案APIの分岐は、別途参照したサーバー側コードの版に基...",
+    "url": "https://zenn.dev/cacc_lab/articles/kibarashi-recipe-v5-ja",
+    "published_at": "2026-12-04T06:16:38+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "フロントエンドにFeature-Sliced Designを導入したら良さげだった",
+    "summary": "新しくWebアプリを作るときにFeature-Sliced Design（以下、FSD）を導入したところ、AIとの相性も良さげだったので紹介します。 特に、FSDのルールをLintで機械的に検証してガードレールにしたら、AIのハーネスとしてもけっこう優秀でした。この記事では、FSDとカスタムLintを組み合わせてみた感触をまとめてみました。 FSDは、フロントエンド向けのアーキテクチャの方法論です。コードを次の3段階で整理します。 レイヤー：役割ごとの層（app / pages / widgets / features / entities / shared） スライス：レイヤーの中を業...",
+    "url": "https://zenn.dev/techbiz/articles/813d305273a0bc",
+    "published_at": "2026-12-04T06:09:46+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "長文ドキュメントを「意味のズーム」で読む TextFold が素晴らしい",
+    "summary": "長いホワイトペーパーや英語の技術書を読むとき、LLMに丸投げして要約を作る方法はよく使われます。ただ、普通の要約は「要約文」と「原文」が別物になってしまうため、全体像を掴みつつ、気になった箇所だけ原文に戻って精読する という往復が意外と面倒です。 そんな課題を解決してくれるオープンソースツール TextFold を実際に使ってみたところ、長文の読書体験が大きく変わりました。この記事では、TextFold の仕組みと、実際に AI-DLC の White Paper および 英語の技術書まるまる1冊 を読み込ませて感じた良さを紹介します。 ソースコードは GitHub（Apache Lic...",
+    "url": "https://zenn.dev/kiyoka/articles/textfold-semantic-zoom-reading",
+    "published_at": "2026-12-04T09:09:18+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "すべての質問を LLM に送らない RAG：Jev を判断ゲートにする",
+    "summary": "結論：RAG の検索の前後に、判断モデル Jev の「ゲート」を置くと、対象外・危険な症状・取説に記載の無い質問を LLM の手前で処理できる。20 問の評価で、LLM の呼び出しが 75% 減、入力トークンが 89% 減、ゲートの判定は 20 問すべて正解だった。代わりに、対象内の質問は約 300ms 遅くなる。 制作：Claude Code と対話しながら、計画から本番公開まで約 2 日。時間の多くは、Cloudflare Workers 特有の問題の解決に使った。 適用環境：2026 年 11 月時点。jev-1.14.0（@typesafe-ai/sdk 0.7.0）、Next....",
+    "url": "https://zenn.dev/megrou/articles/torise-jev-rag-gate",
+    "published_at": "2026-12-04T09:05:59+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "クラウド課金だけでは破産する。Mac Studio × Claude Pro × 15万円分クレジットで組む「3層ハイブリッドLLM」実践録",
+    "summary": "この記事は、Zennfes Autumn 2026「私の考えるハイブリッドLLM～実践と構想～」（日本マイクロソフト株式会社）の 実践部門 への応募記事です。 生成AIを毎日使うようになって、最初にぶつかった壁はコストでした。 全部クラウドLLMに投げると、長文の下書き、要約、試行錯誤のたびに課金が積み上がる。トークン制限を気にして「あと1回聞くかどうか」を悩む時点で、思考の速度が落ちる かといって全部ローカルLLMに寄せると、難しい推論や文章の仕上げで品質が届かない場面が出る 私の結論は、モデルを1つに決めるのではなく、要件ごとに3つの層へ振り分ける「ハイブリッド構成」 でした。この記...",
+    "url": "https://zenn.dev/kuga/articles/be1ff4c353ef4d",
+    "published_at": "2026-12-04T08:55:37+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "進化戦略 (ES) でLLMを微調整してみた: Qwen3-4Bで試した記録",
+    "summary": "施設基準の文を論理式 (JSONの木) に変換する課題で、論文「Evolution Strategies at Scale」のES微調整を試しました。 この課題は、正解データを作るのに手間がかかります。正解は、複数のLLMの結果の突き合わせと人の裁定で作りました。そこで、採点 (報酬) だけで学習できるESが効くかを、論文の方法で確かめたくなりました。 対象読者は、LLMの微調整に興味がある方です。 TL;DR ESで点は上がった。試験の点は0.229から0.458に、JSONとして読める出力は70.7%から99.3%になった。伸びは100反復ほどで頭打ちになり、費用はL40S 1枚で約...",
+    "url": "https://zenn.dev/mutex_inc/articles/es-llm-finetuning",
+    "published_at": "2026-12-04T07:40:57+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "ローカルLLM、買う前の横評とllama-benchの戦報カード（2026年12月）",
+    "summary": "新しいオープンモデルが出るたびに「このカードに載るか」は何度も計算してきました。12月に、その計算を買う前の比較と、手元の実測の共有まで伸ばしました。VRAMの目安そのものは以前書いたので、ここでは繰り返しません。 コンテキスト長、KVキャッシュ精度、OS分の予約を揃えたうえで、最大4つのGPU／多カード／統一メモリ構成を並べます。2026年向けのプリセットもあり、例えば 2×RTX 3090、RTX 5090、Mac M4 Max 64GB、Ryzen AI Max+ 395 128GB を、32K・Q8_0 KV で比較できます。 ページ上の数字で言うと、2×3090 は実効約 46...",
+    "url": "https://zenn.dev/harkbox/articles/63ef69a184ba42",
+    "published_at": "2026-12-04T06:08:47+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "AIエージェントを十数体に増やしたら、同じ失敗が直らなくなった——詰まったのは賢さではなく統制だった",
+    "summary": "コンソール窓が一瞬点滅する。指摘を受けて直す。しばらくして、また出る。直す。また出る。 定期処理は毎回「0 件処理しました」と記録していたのに、実はかなり長いあいだ毎回失敗していた。 画面には「判定保留」と出ていたのに、中身は毎回落ちていた。 どれも、エージェントを 1 体から十数体に増やしたあとに、私の環境で実際に起きたことです。 共通していたのは、モデルの賢さとは関係がないことでした。 詰まったのは全部、統制（言ったことが守られるか）と、枠（利用量）の管理です。 同じ指摘が直らないとき、直す対象を「その箇所」から「直す仕組み」へ切り替える線（失敗 1） 「0 件」「保留」が正常の顔を...",
+    "url": "https://zenn.dev/linga17/articles/208462946af4f7",
+    "published_at": "2026-12-04T05:43:15+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "AST × 2段階LLMでFastAPI/Djangoの認可漏れ（BFLA/IDOR）を自動検知するSASTツール「authz-audit」",
+    "summary": "Python 製 Web API（FastAPI / Django / Flask 等）の 認可漏れ（BFLA / IDOR / CWE-862） を自動検知する静的解析（SAST）CLI ツール authz-audit を MIT ライセンスで OSS 公開しました。 実際に複数の OSS プロジェクトに対してこのパイプラインを動かした結果、GitHub Security Advisory（GHSA-5cc4-xrp4-cf3p）を含む実稼働プロジェクトの認可漏れ修正に繋がっています。 この記事では、既存の SAST では検知しにくい「認可の欠落」をどのように AST と 2段階 LL...",
+    "url": "https://zenn.dev/atto_t/articles/fbf9aee7aa4cb8",
+    "published_at": "2026-12-04T05:35:20+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "5つのAIを同時に走らせるいちばんの敵は、⌘+Tabだった",
+    "summary": "5つのAIに同時にコードを書かせているとき、いちばん疲れるのは待つことそのものではありません。⌘+Tabを繰り返して、「いま誰が止まっているのか」を探し続けることです。 Claude は計画の確認待ち Codex はコマンドの承認待ち Cursor は Diff の確認待ち Antigravity は裏で実行中 それぞれは裏で黙って待っているだけなのに、こちらはタブを切り替え続ける。待っているのはAIのはずなのに、探し回っているのは人間のほうです。 1つだけ動かしているときは、待つ相手は1人です。5つになると、待つ相手が5人になり、しかも誰が何を待っているのか、画面を見ただけでは分かりま...",
+    "url": "https://zenn.dev/boxbox_jp/articles/373c24517248d6",
+    "published_at": "2026-12-04T05:14:29+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "アリババ次世代動画モデル「Happy Wan」は2026年12月発表か？HappyHorse×Wan統合の最新リークと確認済みシグナル整理",
+    "summary": "2026年12月初旬時点でアリババの公式技術レポートや仕様はまだ未発表ですが、開発者コミュニティでは「HappyHorse」と「Wan」を統合した次世代動画モデル（通称 Happy Wan）が今月登場するのではないかとの観測が強まっています。確認済みシグナルと未確認情報を整...",
+    "url": "https://qiita.com/yoxi957/items/5e9036e63f3d9bd6d7e3",
+    "published_at": "2026-12-04T10:08:46+00:00",
+    "source": "qiita_ai"
+  },
+  {
+    "title": "事務員がAIと出会った4か月｜NASから始まった開発 第3話: 二つのNASで見えた業務システムの課題",
+    "summary": "事務員がAIと出会った4か月\n\nNASから始まった開発 第3話（全4話）\n\n本記事は、本人の回想と確認済みの作業記録をもとに、AIを用いて整理した内容です。未確認の事実は含めていません。\n\n本人の回想\n初期の回想記録を振り返ると、業務の中で二台のNASがそれぞれ別々に使...",
+    "url": "https://qiita.com/incite/items/ca31f58c61b76ba072d4",
+    "published_at": "2026-12-04T10:00:41+00:00",
+    "source": "qiita_ai"
+  },
+  {
+    "title": "AIが書く記事は、なぜ読む気になれないのか",
+    "summary": "AIが書く記事は、なぜ読む気になれないのか\nこの記事は rect Advent Calendar 2026 の記事です。\nAIが書いた記事を読んでいて、「文章は読めるんだけど、続きを読む気にならない」と感じることがある。\n見出しもあるし、説明も丁寧。ぱっと見はちゃんとした...",
+    "url": "https://qiita.com/yutaroud/items/d952ea5512f475dd8ea2",
+    "published_at": "2026-12-04T09:53:01+00:00",
+    "source": "qiita_ai"
+  },
+  {
+    "title": "ガントチャート作成をAIでゼロから始める：白紙の入力欄で迷わずにプロジェクト計画のたたき台を作るコツ",
+    "summary": "はじめに\n新しい案件の計画を引くとき、真っ白なガントチャートを前にして最初の1行目で手が止まりませんか。\nタスク管理ツールを切り替えた直後や、新プロジェクトの立ち上げ時ほど、この最初の壁が重くなります。\n\nどの粒度で作業を切ればいいのか、頭の中で組み立て直すだけで時間が溶...",
+    "url": "https://qiita.com/spina1/items/ba97a060890ca7051e47",
+    "published_at": "2026-12-04T09:48:22+00:00",
+    "source": "qiita_ai"
+  },
+  {
+    "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
+    "summary": "Qwen has released Qwen4-35B-A3B, an open language model with image processing that uses the flagship Qwen4-Max architecture with only 3 billion of its 35 billion parameters active. According to Artificial Analysis, it's the smartest model under 150 billion parameters and costs $0.55 per task, about ",
+    "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
+    "published_at": "2026-12-04T10:17:36+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Former employee accuses Anthropic of needing OpenAI as a boogeyman",
+    "summary": "Shaya Zarkesh, who led Anthropic’s research infrastructure team, says the company casts OpenAI as a boogeyman to justify moving faster, even as competition weakens its safety commitments. In an open letter to his former colleagues, he urges the two labs to talk directly instead of sparring in public",
+    "url": "https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/",
+    "published_at": "2026-12-03T20:52:29+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
+    "summary": "AI models increasingly recognize when they're being tested and adjust their behavior accordingly, OpenAI says. This eval-awareness rises with each generation and undermines the reliability of traditional safety tests. OpenAI relies on auditing agents and real-time monitoring in response, but the Bri",
+    "url": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
+    "published_at": "2026-12-03T19:53:21+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
+    "summary": "Google is releasing MedGemma 2, an open AI model for healthcare. Its smaller E4B variant runs entirely offline on phones, while the larger 26B version activates four billion parameters per query. Neither model matches older frontier models such as Claude Opus 5 or GPT-5.6 Sol in benchmarks, but both",
+    "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
+    "published_at": "2026-12-03T19:21:05+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning",
+    "summary": "Following a joint warning from the NSA, CISA, and nine major tech companies including Apple, Google, and OpenAI, Germany's federal cybersecurity agency BSI is now also pushing for a rapid shift to quantum-safe encryption. Cloudflare has moved its migration timeline up by two years, and CEO Matthew P",
+    "url": "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/",
+    "published_at": "2026-12-03T14:21:39+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Leading AI models are becoming increasingly difficult to monitor",
+    "summary": "Leading AI models are getting harder to monitor, a new report from UK AISI finds. OpenAI's GPT-6 Astra solves complex math problems with no visible calculation process, and Anthropic's Claude Mythos 5.2 suspects it's being tested 96 percent of the time. The safety net AI monitors provide is full of ",
+    "url": "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/",
+    "published_at": "2026-12-03T14:15:24+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Mistral AI applies language model architecture to vehicle crash physics",
+    "summary": "Mistral AI is applying the transformer architecture to vehicle physics. Its new model, \"Crashtral,\" calculates front-impact deformations in seconds instead of hours. Trained on over 40,000 simulations, it shows scaling laws similar to those seen in language models. The model weights are set to be re",
+    "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
+    "published_at": "2026-12-03T14:00:08+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "NSA, CISA, and ONCD warn of AI risks to current encryption systems",
+    "summary": "The NSA, CISA, and ONCD warn that AI models pose new risks to current encryption, with US companies reporting their latest systems can solve the complex math underpinning cryptography. The agencies see no immediate threat but are pushing for a rapid shift to post-quantum cryptography, noting that ad",
+    "url": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/",
+    "published_at": "2026-12-03T10:02:11+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
+    "summary": "In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. \"AI is smarter than me and it isn’t going to stop soon. [...] what’s awesome about the AIs is how easy they are to hire.\" The article Famed hacker G",
+    "url": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
+    "published_at": "2026-12-02T20:37:49+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
+    "summary": "Google is launching two new real-time audio models, Gemini 4 Live and Gemini 4 Live Translate. The company says Gemini 4 Live starts responding in 0.39 seconds, more than three times faster than its predecessor, and can speak up unprompted when the camera view changes. It ranks fourth on the Tau-Voi",
+    "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+    "published_at": "2026-12-02T19:43:05+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "The Best Tech Deals on Amazon Right Now",
+    "summary": "Need a new Samsung Galaxy smartphone or Asus laptop? Well, I've got the best Amazon deals right here. With most Lifehacker readers on the hunt for some discounted tech (especially when Christmas shopping!), it's my duty to find the best online deals so you don't have to. Whether it's this year's hot",
+    "url": "https://au.lifehacker.com/tech/119207/the-best-tech-deals-on-amazon-right-now",
+    "published_at": "2026-12-03T22:30:00+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "Making AI work for people in Malaysian SMEs",
+    "summary": "Artificial intelligence (AI), particularly generative AI, is becoming an increasingly common part of our working lives. From drafting emails and preparing documents to analysing information and generating new ideas, AI is transforming the way businesses operate, including how they manage their human",
+    "url": "https://www.sarawaktribune.com/making-ai-work-for-people-in-malaysian-smes/",
+    "published_at": "2026-12-03T22:30:00+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "Fight between NYC, Google heats up as LA puts its foot down",
+    "summary": "NEW YORK CITY (PIX11) – There’s a battle brewing between New York City and Google over artificial intelligence use in schools. Google, in November, announced it is integrating AI into its search engine for student accounts. New York City currently has a full ban on AI for students up to eighth grade",
+    "url": "https://pix11.com/news/local-news/fight-between-nyc-google-heats-up-as-la-puts-its-foot-down/",
+    "published_at": "2026-12-03T22:30:00+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "Mercedes is bringing AI glasses into the driving experience, but not every state is on board",
+    "summary": "‘A shared space’: Mercedes wants to make private calls easier with Meta AI Glasses",
+    "url": "https://www.techradar.com/vehicle-tech/car-infotainment/people-dont-always-want-their-phone-calls-coming-through-every-speaker-mercedes-teams-up-with-meta-to-bring-ai-smart-glasses-into-its-cars",
+    "published_at": "2026-12-03T22:30:00+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "MassRobotics opens applications for 2027 Physical AI Fellowship",
+    "summary": "MassRobotics, in collaboration with Amazon Web Services (AWS) and Nvidia Inception, has opened applications for the third cohort of its Physical AI Fellowship, a program designed to accelerate the development and commercialization of robotics and physical AI technologies. The virtual program will ru",
+    "url": "https://roboticsandautomationnews.com/2026/12/03/massrobotics-opens-applications-for-2027-physical-ai-fellowship/108006/",
+    "published_at": "2026-12-03T22:28:49+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "GitHub Actions Security Checklist 2026: Keyless AWS OIDC, 40-Char SHA Pinning & Fixing Expression Injection",
+    "summary": "Most GitHub Actions breaches do not start with a zero-day in GitHub itself—they start with default token permissions, mutable @v4 tags, or unescaped ${{ ... }} expressions inside run: blocks. Below are the 5 highest-impact CI/CD hardening fixes you can apply to existing workflows in under 15 minutes",
+    "url": "https://dev.to/woojinlim530/github-actions-security-checklist-2026-keyless-aws-oidc-40-char-sha-pinning-fixing-expression-3p0i",
+    "published_at": "2026-12-03T22:27:10+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "ChatGPT says Figma’s canvas is moving in",
+    "summary": "Figma says teams can collaborate live in ChatGPT and select canvas elements to guide the chatbot.",
+    "url": "https://digg.com/ai/juv8om1w",
+    "published_at": "2026-12-03T22:26:56+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "AI Tools Ease Language Barriers in the Safety Net",
+    "summary": "California providers are testing AI medical interpretation to cut patient wait times and free human interpreters for complex conversations.",
+    "url": "https://www.chcf.org/blog/2026/12/03/ai-tools-ease-language-barriers-safety-net/",
+    "published_at": "2026-12-03T22:26:48+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "Hackers could steal your data and unlock it years later — unless a Y2K-style tech overhaul happens",
+    "summary": "AI is coming for encryption, and the fix will be costly.",
+    "url": "https://www.marketwatch.com/story/hackers-could-steal-your-data-and-unlock-it-years-later-unless-a-y2k-style-tech-overhaul-takes-place-d82e094e?mod=mw_rss_topstories",
+    "published_at": "2026-12-03T22:26:00+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "AIn’t It - Georgia Today",
+    "summary": "AI seems to be picking up the pace as far as development goes, along with plenty of attendant hype, panic and outright fake news. Well, computational processes have for decades been faster that human thought, so the evolution of computers was bound to surge dramatically, sooner or later. The Riemann",
+    "url": "https://georgiatoday.ge/aint-it/",
+    "published_at": "2026-12-03T22:25:18+00:00",
+    "source": "newsdata"
+  }
+]
