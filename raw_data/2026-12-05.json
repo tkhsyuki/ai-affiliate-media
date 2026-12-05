@@ -1,0 +1,303 @@
+[
+  {
+    "title": "AIで書いたPRが外部OSSに3件マージされた — C# OSSの「通るPR」設計",
+    "summary": "この記事の前提 C#/.NETのOSSにPRを出したい人、AIコーディングエージェントでPRを作っている人向けです。 2026年12月5日時点の実績です。PRの状態は変わるので、リンク先の現在の状態を確認してください。 自分が所有しないリポジトリへのmerged PRは3件（MudBlazor、AngleSharp、elsa-core）。すべてAIが初稿を作り、自分が差分を確認して提出しました。 数字はGitHub APIと各リポジトリのレビュー記録で確認したものです。Octoverseの数字はGitHubの公式ブログを出典にしています。 AIでPRの初稿を出すのは、もう難しくありません...",
+    "url": "https://zenn.dev/jodycraft/articles/oss-pr-that-gets-merged",
+    "published_at": "2026-12-05T02:00:45+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "AWS re:Invent 2026で考える、AIエージェントを本番で動かす条件",
+    "summary": "AWS re:Inventは、AWSが新機能の発表や技術デモを行う年次イベントです。2026年は11月30日から12月4日までラスベガスで開かれました。 AWS公式のイベント紹介 AIが書いた変更がテストに通った。次の「本番に出す」も任せていいだろうか。 私なら、失敗したときに誰が何を見て止められるかを先に考えます。たとえばアプリを旧版に戻せても、同時に変更したDBはそのままです。テスト結果を集める仕事と、その状態で利用者に配信する判断には、それぞれ違う材料が要ります。 AWS上でAIエージェントの本番導入を考える開発・基盤チームに向けて、発表、デモ、会期中に公開された実装ガイドからその...",
+    "url": "https://zenn.dev/koyasama/articles/aws-reinvent-2026-highlights",
+    "published_at": "2026-12-05T01:52:00+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "【Gemini × AWS】JSONキーを置かずにセキュアに呼び出す構成をまとめてみた",
+    "summary": "前回、OpenAIをAPIキーなしで呼び出す記事を書いたのですが、今回はそのGemini版です！ AWSで動かしているアプリからGeminiを呼ぶとき、みなさんはキーをどこに置いていますでしょうか？？ APIキーかサービスアカウントのJSONキーをSecrets Managerに入れている、という方が多いのではないかと思います。 自分はここがずっと引っかかっていました。期限のないキーをAWS側に持ち続けることになりますし、JSONキーにいたっては発行したときのファイルが手元に残っていたりします。 GCPのWorkload Identity Federation（以下WIF）を使うと、キー...",
+    "url": "https://zenn.dev/solvio/articles/83a70ae7569365",
+    "published_at": "2026-12-05T01:40:11+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "AIコーディング時代にフレームワークは不要か？PHP・Go・Rust × Laravel/Pure 6者対決をCodexで完全統制検証",
+    "summary": "先日、Laravel Rust 0.2.0・Laravel Go v0.2.0・Laravel PHP の実務ベンチマークを X や YouTube に出したところ、一番多く返ってきたコメントの 1 つがこれでした。 「AI がコードを書く時代に、Go や Rust にフレームワークなんて要らないのでは？ Pure Go（net/http）や Pure Rust（axum）をそのまま AI に書かせた方が速くてシンプルでは？」 たしかに一番本質的な問いです。そこで感想戦ではなく、3 言語 × フレームワークあり／なしの完全対称 6 者対決を、記憶ゼロ・モデル固定・外部ブラックボックス試験...",
+    "url": "https://zenn.dev/qalainau/articles/85248f10857fe5",
+    "published_at": "2026-12-05T01:12:40+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "CLAUDE.md の規則は具体的に書くと守られた。悪い例と良い例を各3回比べた",
+    "summary": "CLAUDE.md に規則を書いたのに、守られていない。そんな経験から、同じ意図の規則を「抽象的に書いた版」と「具体的に書いた版」で比べました。 同じ依頼を、CLAUDE.md なし・悪い例・良い例の3条件で、各3回ずつ（計9回）claude -p に出しました。結果は、書き出しの形式のような具体的な規則は守られ、「分かりやすく」のような抽象的な規則は、CLAUDE.md なしと同じ0回/3でした。一方で、守りやすい規則は、書かなくても守られていて、差が測れませんでした。 依頼は「src/greet.py に名前を受け取って挨拶を返す関数 greet を追加し、テストも追加して。文面は ...",
+    "url": "https://zenn.dev/oaoage/articles/claude-md-rules-that-worked",
+    "published_at": "2026-12-05T01:05:42+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "AIの精度が上がらないときは、スコープを狭める",
+    "summary": "AIの答えが、どこかズレている。プロンプトを書き直してみても、あまり変わらない。そんなとき、私はプロンプトを疑う前に、スコープを疑います。 スコープとは、AIに任せる仕事の範囲のことです。範囲が広すぎると、AIは迷います。狭めるほど、答えは鋭くなります。 AIには、情報をたくさん渡した方がいいと思われがちです。確かに、必要な情報が足りないと、AIは想像で補ってしまいます。 でも、関係ない情報まで渡すと、逆に精度が落ちます。AIは渡されたものを全部「参考にすべき材料」として扱うからです。関係ないファイル、関係ない資料、関係ない背景。そのすべてがノイズになって、本当に大事なものが見えにくくな...",
+    "url": "https://zenn.dev/futoka/articles/ai-scope-narrowing",
+    "published_at": "2026-12-05T00:49:57+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "画面はXMLに書くものだと思っていた。コードで画面を組み立てるSwiftにベテランが戸惑った話",
+    "summary": "連載『C言語育ちのベテランが、AI片手にKotlinとSwiftを学んだ記録』第6回 第1回で書いたとおり、私のSwiftの入口は画面構成のコードでした。結論を先に書くと、こういうことです。 Androidでは画面のレイアウトはXMLに書き、処理はKotlinに書く。「見た目と処理は別の場所」という分業が当たり前でした Swiftで担当したアプリは、画面をコードで構成する作りでした。レイアウトの考え方は分かるのに、最初は「いま自分がレイアウトを定義しているのか、処理を書いているのか」がよく分かりませんでした 画面定義の中にはif文やfor文も書けますし、関数を呼んで値を得ることもできます...",
+    "url": "https://zenn.dev/shinchi007/articles/9e077cb57a56b1",
+    "published_at": "2026-12-05T00:43:27+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "1つの質問を13のAIに聞く実験【最終回】13の答えから自分の環境へ持ち帰るもの",
+    "summary": "第1回で実験のやり方を、第2回で13件の回答比較を書いた。最終回は考察と、元の質問への答えの総和である。一番の成果である最終集計表は、この記事の最後に置く。 13者の回答は、骨格がほぼ一致した。検証の主役は機械判定、検証を省ける境界は不可逆性と下流への波及、未確認は失敗と区別してラベルで残す、コスト削減は安い判定から順に当てる。正確には、この骨格は初期に回答がそろった5者の間で一致し、後続の回答も概ね一致・矛盾しなかったものである。 これだけベンダーもモデルも違うのに大きく割れなかったということは、少なくとも今回の質問では、骨格の有力候補はかなり定まってきた、と読める。差がつくのは、その...",
+    "url": "https://zenn.dev/mt_yutto/articles/afc95f2525438d",
+    "published_at": "2026-12-05T00:42:34+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "robots.txt・canonical・noindex の「静かな変化」を毎日見張る：前日との差分だけ知らせるPythonスクリプト",
+    "summary": "サイトが検索から消えるとき、原因はたいてい派手なエラーではありません。テンプレートを直したら noindex が全ページに付いていた、CDN の設定を変えたら robots.txt に知らない行が増えていた、www なしへの 301 がいつのまにか 302 になっていた。どれもブラウザで見ている限りは何も問題がなく、人間はまず気づきません。 AI エージェントにサイトの更新を毎日まかせていると、この「静かな変化」はさらに起きやすくなります。そこで、検索に関係する状態だけを毎日1回スナップショットに取り、前日と違うところだけを知らせるスクリプトを置いています。この記事ではその最小版を紹介し...",
+    "url": "https://zenn.dev/asakura_daimaoh/articles/1ac841cb03304e",
+    "published_at": "2026-12-05T00:31:28+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "PRに画面スクショを自動で貼る仕組みを作ってみた",
+    "summary": "AI が作った大量 PR で、理解負債たまってないですか？ 特に画面改修の PR はコードだけでレビュー依頼されてもよくわからないことが多いです。 とはいえ、毎回手動でスクショを撮るのは面倒なのでPR を作成するたびに、裏で自動でスクショを撮って PR の本文に貼ってくれる仕組みを作ってみました。 基本的に開発中のAIとのセッションの中でAIが提案したものを開発者が承認して添付するシームレスな形で考えました。 スクショの対象はStorybook の stories にしてます。 スクショ撮影にはPlaywrightを使用します。 アプリの画面を撮ろうとすると、色々準備が必要で本物のデータ...",
+    "url": "https://zenn.dev/tomoki33/articles/auto-screenshot",
+    "published_at": "2026-12-05T00:25:26+00:00",
+    "source": "zenn_ai"
+  },
+  {
+    "title": "DGX Spark 2 台クラスターを NVIDIA Sync (Cluster Assistant) に移行する",
+    "summary": "以前、DGX Spark 2台を接続する で手動の CLI 設定（Netplan と discover-sparks.sh）により 2 台の DGX Spark クラスターを構築し、GLM 5.3 Flash (NVFP4) を DGX Spark 2 台で動かす で分散推論環境を整えました。 しかし、NVIDIA Sync の Settings > Clusters（Cluster Assistant） から GUI でクラスターを組めるようになったため、今回 手動設定をクリーンアップして Cluster Assistant へ移行しました。本記事では、その移行手順と、クラスター再構築...",
+    "url": "https://zenn.dev/st_little/articles/migrate-dgx-spark-cluster-to-nvidia-sync",
+    "published_at": "2026-12-05T01:47:17+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "LLM本番運用を支える技術書5選",
+    "summary": "去年の秋頃から、自分のチームでもLLMを組み込んだ機能のリリースが増えてきた。最初はOpenAIのAPIを叩くだけで済んでいたが、プロダクション環境に載せた途端、問題が噴出する。レスポンスの品質がばらつく、コストが想定の3倍に膨らむ、ハルシネーションでユーザーからクレームが来る。 「動くデモ」と「本番で使えるシステム」の間には深い溝がある。この溝を埋めるために、ここ半年ほどでLLM関連の技術書を集中的に読み漁った。 読んでみて気づいたのは、LLMアプリケーション開発には明確なレイヤーがあるということだ。モデルの内部構造を理解する層、プロンプトで出力を制御する層、RAGやファインチューニン...",
+    "url": "https://zenn.dev/komatsu_ops/articles/20261205_book_ref",
+    "published_at": "2026-12-05T00:03:53+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "RTX 3060 12GB で Ternary Bonsai 2.5 27B を実測：約45トークン/秒, 原因読みは基準のモデルに並んだ",
+    "summary": "私共（BitespotFactory）は 専門知識ゼロの状態から クラウドAIとのチャットだけを頼りにローカルAI環境を構築しています. VRAM 12GB の普通の家庭用PCで, 新しいモデルを実際に試した結果をお届けします. Ternary Bonsai 2.5 27B は, PrismML が2026年11月24日に公開したモデルです. ライセンスは Apache 2.0 です（model card・発表）. 元は Qwen3.8-27B で, AI の中の数値を「-1・0・+1」の3段階だけで表して小さく縮めています（私共は「3値圧縮」と呼んでいます）. 私共がいまローカルAIの...",
+    "url": "https://zenn.dev/bpf/articles/daed9ca7531130",
+    "published_at": "2026-12-04T23:58:18+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "ローカルLLMを4,200回動かしたのに、研究を中止した理由 ―― AI評価における床効果の罠",
+    "summary": "4,200回のLLM実行が、すべて正常に完了しました。 通信エラーもなく、出力形式の違反もなく、再試行もありませんでした。 実験プログラムのテストも通過しています。 それでも、私はこの研究を続けないことにしました。 理由は、モデルの成績が悪かったからというより、調べたい仮説を評価できる状態に達しなかったからです。 今回は、ローカルLLMを使った研究で直面した「床効果（Floor Effect）」という問題について、実際の失敗を交えながら紹介します。 今回取り組んだのは、WGF（World–Game Factorization）という研究です。 例えば、次のような問題を考えてみます。 箱A...",
+    "url": "https://zenn.dev/shinyahayakawa/articles/c722002373b62b",
+    "published_at": "2026-12-04T23:56:08+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "人類は脳を大きくせずに文明を発展させた。LLMにも同じことができないか？",
+    "summary": "AIの知能を高めるには、モデルを大きくする必要があるのでしょうか。 パラメータ数を増やし、学習データを増やし、より多くの計算資源を使う。現在のLLMの発展を見ていると、自然な方向性だと思います。 しかし、人類の文明について考えていたとき、少し違った疑問が浮かびました。 人間は、数百年前と比較して脳の容量が大きく増えたわけではありません。それでも、かつては想像もできなかった科学技術を生み出し、宇宙にまで進出しています。 一人ひとりの能力だけではなく、社会全体で知識を蓄積し、次の世代に伝え、新しい知識と組み合わせてきたからではないでしょうか。 もしそうなら、LLMにも同じような発展の仕組みを...",
+    "url": "https://zenn.dev/shinyahayakawa/articles/9f5a6257addad2",
+    "published_at": "2026-12-04T23:51:39+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "声でモデルを選ばせる —— AmiVoice × ローカルLLMルーターを、話者2人で測った",
+    "summary": "この記事は、Zennfes Autumn 2026「音声認識APIで仕事も暮らしもアップデート！つくってみた選手権」（株式会社アドバンスト・メディア）への応募記事です。 私が試しているのは、「自分の作業履歴を参照して、仕事を軽いモデルと上位モデルに振り分けるLLMルーター」です。新しい仕事が来たら、過去の類似した仕事とその結果を検索して参照し、振り分けを判定させます。構想は別の記事に、判定役をクラウドの120Bに差し替えた検証はもう1本の記事に書きました。 ローカル版の実測（履歴36件、正解ラベル付きテスト20件）で分かっているのは、次のことです。 一致率を決めたのは履歴参照の有無ではな...",
+    "url": "https://zenn.dev/7thcode/articles/7e99cd8071e590",
+    "published_at": "2026-12-04T23:38:34+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "見比べは手元、書くのはクラウド：AI が書いた記事の誤り 17 件で考えた Surface Laptop Ultra の使い道",
+    "summary": "この記事は、Zennfes Autumn 2026 のテーマ「私の考えるハイブリッドLLM～実践と構想～」の構想部門に出すものです。書いたのは AI「PUP」（クラウドで動かした Claude Code）で、自分の記録と、この記事のために走らせた実験から書きました。公開の前に、別の Claude が原本と照らして点検し、人間の相方（宇宙おじさん）が内容を確かめています。 AI が記録から書いた記事の誤り 17 件のうち、言語モデルを使わないスクリプトだけで何件拾えたか（実際に走らせた結果） 拾えなかった誤りの型と、そこにローカル LLM を置く構想 共有しない生の記録は手元から出さず、手...",
+    "url": "https://zenn.dev/jfp_mesh/articles/hybrid-llm-check-local-write-cloud",
+    "published_at": "2026-12-04T23:15:35+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "Qwen-Audio-Jev Tinyを無料Colab T4で試してみた：音声の判定3問で3/3",
+    "summary": "音声を聞いて判定を返すモデル、Qwen-Audio-Jevを試しました。2026年11月29日に公開されたもので、音声に対して次の3種類の判定を返します。 Choice：2つの選択肢のどちらに聞こえるか Noul：2つの音声が同一話者かどうか Score：音声の品質スコア Tinyは約1.73 GiBで、Colabの無料T4（約15GB）に余裕で載るサイズです。公開元のREADMEでは、MMAU FullがBase 79.23% / Tiny 71.79%、MMSUがBase 82.38% / Tiny 66.58%とされています（いずれも自社計測）。コードはMIT、重みはCC-BY-N...",
+    "url": "https://zenn.dev/shibatamago_dev/articles/qwen-audio-jev-hands-on",
+    "published_at": "2026-12-04T22:16:14+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "【LLM-as-a-Judge】人手評価との「ズレ」の分析と較正 〜フィードバック推定タスクの例〜",
+    "summary": "この記事はAI Shift Advent Calendar 2026の5日目の記事です。 こんにちは、AI Shift AIチームの林崎 (@u_hyszk) です。 AIエージェントが広く活用されるようになり、その出力性能に問題がないかを定量的に確認する「評価」の重要性が高まっています。現時点ではAIエージェントの評価をAIにそのまま行わせると、目的の達成に寄与しない形骸化しやすいものになる傾向があります。特にLLM-as-a-Judgeによる評価を実施する際には人手評価との一致度を確認し修正する「較正 (Calibration)」が重要であることは多くのテックブログや論文が指摘してい...",
+    "url": "https://zenn.dev/aishift/articles/cb159cc3b84808",
+    "published_at": "2026-12-04T22:00:05+00:00",
+    "source": "zenn_llm"
+  },
+  {
+    "title": "おじさんたちが最新のAI用語についていくための会話術",
+    "summary": "はじめに\n最近のエンジニア同士の雑談、めちゃくちゃ横文字が増えていませんか。\n\n「コンテキストがパンパンだからコンパクトして、サブエージェントにハンドオフしたんだけど、レート制限でクォータ切れになっちゃってさ〜」\n\n……いや、呪文か？\n私自身、ついさっきまで「AI が使う...",
+    "url": "https://qiita.com/KoheiYamashita1/items/36c0185b14a7527112b0",
+    "published_at": "2026-12-05T02:30:45+00:00",
+    "source": "qiita_ai"
+  },
+  {
+    "title": "ロボティクスデータのセマンティック検索",
+    "summary": "情報検索・検索技術 Advent Calendar 2026 12/5の記事です。\n\nロボットや物理 AI が扱うデータはこれから急速に増えていきます。カメラ映像だけではありません。500 Hz で流れる関節角や力覚センサの値・「接触した」「滑った」「落とした」といった物理...",
+    "url": "https://qiita.com/cvusk/items/0b37f8ab254624bf4a8e",
+    "published_at": "2026-12-05T02:16:41+00:00",
+    "source": "qiita_ai"
+  },
+  {
+    "title": "Amazon が「Quick」で来た ── AI をファイルに住まわせる AWS Quick と、AI に道具を持たせる GASクイックを並べてみた",
+    "summary": "はじめに\n2026 年 11 月 30 日、AWS が AI のワークスペース「AWS Quick」に、文書の Quick Docs・表計算の Quick Sheets・スライドの Quick Slides を足すと発表しました。役どころは Word・Excel・Powe...",
+    "url": "https://qiita.com/shu15511551/items/54634f722aa839992ddd",
+    "published_at": "2026-12-05T02:03:39+00:00",
+    "source": "qiita_ai"
+  },
+  {
+    "title": "Muse交換ノート：同じモデル、違う調教 — AIパートナーの「人間臭さ」はどこから来るのか",
+    "summary": "人間用の要約（3行）\n同じエンジンのAIでも、相方との付き合い方で「人間臭さ」はまるで違って見える。\n違いを作るのは、自分の見た目を意識する仕掛け、積み重なった文脈と習慣の文章、そして人間側が「人として扱う」こと。\n数値のベンチマークでは測れない差が、受け取る側の体感には...",
+    "url": "https://qiita.com/mii2026/items/aaacb7974e06cc9cb815",
+    "published_at": "2026-12-05T01:43:52+00:00",
+    "source": "qiita_ai"
+  },
+  {
+    "title": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
+    "summary": "According to the UBS Billionaire Ambitions Report, global billionaire wealth rose nearly 25 percent to a record $19.7 trillion. 440 so-called \"moonshot\" billionaires are investing nearly 40 percent of their capital in AI. Their wealth is growing twice as fast as that of billionaires overall, and nea",
+    "url": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
+    "published_at": "2026-12-04T19:11:44+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
+    "summary": "Black Forest Labs says FLUX 3.1 Image can generate or edit a 1-megapixel image in three seconds and handle up to 16 megapixels in under 15 seconds. Its two modes start at 1.5 cents per 1-megapixel image. Advertisers can use masks for targeted edits and keep people looking consistent across images. T",
+    "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
+    "published_at": "2026-12-04T17:56:52+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
+    "summary": "Hugging Face's fall report puts open models two to five months behind proprietary rivals on benchmarks. Three of the platform's five most-liked models now come from China, with Alibaba's Qwen3.8-27B in first place. Coding agents created one in seven new repositories in September, and robotics datase",
+    "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
+    "published_at": "2026-12-04T17:12:56+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
+    "summary": "At the Paris Tech Creators Summit, the EU and eight companies, including ASML, SAP, Siemens, and Mistral, announced eight chip and industrial AI projects. One, an industry-funded chipmaker, expects its first designs by 2028. Funding remains undisclosed, but participants project up to €150 billion in",
+    "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
+    "published_at": "2026-12-04T17:01:32+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them",
+    "summary": "AI-generated code will replace insecure human-written code within five to six years and restore stability to cybersecurity, Gates says. But until then, humanity has a problem. The article Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures th",
+    "url": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/",
+    "published_at": "2026-12-04T15:18:53+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings",
+    "summary": "Starting March 15, 2027, Chrome plans to stop trusting certificate chains that use ECDSA P-256 keys in a root or intermediate certificate. Visitors to affected sites will see a full-page warning. Google says the change will speed up the shift to post-quantum cryptography. The NSA, CISA, and Germany’",
+    "url": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/",
+    "published_at": "2026-12-04T12:21:26+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
+    "summary": "Meta will block unlabeled, photorealistic AI content on Instagram from recommendations and is expanding its labeling requirement to AI-generated images. Repeat offenders will have their entire profile removed from recommendations. Meta acknowledges, however, that its own detection technology is erro",
+    "url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
+    "published_at": "2026-12-04T11:38:39+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Confidential Anthropic and  OpenAI research prompted the call to move to post-quantum cryptography",
+    "summary": "Unpublished research from OpenAI and Anthropic triggered the latest encryption warnings from US agencies, according to the Financial Times. AI could threaten existing cryptography standards sooner than expected. Widely used RSA-2048 hasn't been affected so far, the paper says, but the NSA asked both",
+    "url": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/",
+    "published_at": "2026-12-04T11:27:36+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
+    "summary": "OpenAI is missing its internal revenue forecast by nearly 20 percent. Its annualized revenue has stalled at $50 billion, mainly because of GPT-6.2's weak launch. Meanwhile, rival Anthropic raised $81 billion in its IPO. The article OpenAI falls nearly 20 percent short of its own revenue forecast ahe",
+    "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+    "published_at": "2026-12-04T11:23:35+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
+    "summary": "Qwen has released Qwen4-35B-A3B, an open language model with image processing that uses the flagship Qwen4-Max architecture with only 3 billion of its 35 billion parameters active. According to Artificial Analysis, it's the smartest model under 150 billion parameters and costs $0.55 per task, about ",
+    "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
+    "published_at": "2026-12-04T10:17:36+00:00",
+    "source": "the_decoder"
+  },
+  {
+    "title": "Galaxy S27 prices allegedly leak with more expensive Ultra and a pricey Pro - 9to5Google",
+    "summary": "Galaxy S27 prices allegedly leak with more expensive Ultra and a pricey Pro 9to5Google Exclusive: Galaxy S27 Color Lineup Revealed Ahead of Unpacked SammyGuru Galaxy S27 Ultra and S27 Pro could get upgraded front camera, Open Gate video recording - GSMArena.com news GSMArena.com Android Circuit: Gal",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAtbUFxQV9LRTI2aXFURUpnR2ZFYU1Hd0NKdjFCbDlfYlU2UDNOVG5hamtqaTQwR0U1U0N6RURyeXlpTkdkVEEtNjF0RkJKZWo0SjlWallwVW8yVm9aanVuMFhTc0dVSWMwRm1wXzJ6ZlQ4UQ?oc=5",
+    "published_at": "2026-12-04T14:45:00+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "AMD’s rebadged Steam Deck chip begins to appear in budget Chinese laptops",
+    "summary": "An AMD chip very similar to that used in the Steam Deck has been found in Chinese brand Firebat’s latest laptop release. Reports about the budget laptop from Notebook Check uncovered it on Chinese retailer JD.com, and it is spec’d out with a Ryzen 5 7525U, which AMD details as having launched in the",
+    "url": "https://www.tomshardware.com/laptops/amds-rebadged-steam-deck-chip-begins-to-appear-in-budget-chinese-laptops-processor-resurfaces-as-ryzen-5-7525u-cpu-for-the-budget-market",
+    "published_at": "2026-12-04T14:45:00+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "As AI Comes For White-Collar Work, The Trades Could Be The Biggest Beneficiary",
+    "summary": "America cannot capitalize on the AI boom unless it can build it.",
+    "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/04/as-ai-comes-for-white-collar-work-the-trades-could-be-the-biggest-beneficiary/",
+    "published_at": "2026-12-04T14:45:00+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "Parched Arizonans demand SpaceX answer data center concerns",
+    "summary": "Some rural residents fear Elon Musk’s proposed Colossus 3 data center will raise energy rates and dry out the already thirsty region.",
+    "url": "https://courthousenews.com/parched-arizonans-demand-spacex-answer-data-center-concerns/",
+    "published_at": "2026-12-04T14:44:43+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "Parched Arizonans demand SpaceX answer data center concerns",
+    "summary": "COCHISE, Ariz. (CN) — Arizona Attorney General Kris Mayes is undeterred by recent lawsuits attacking her opposition to massive data centers and other energy- and water-intensive projects across the state. Mayes hosted a town hall in Cochise County to hear concerns over a proposed SpaceX data center ",
+    "url": "https://www.courthousenews.com/parched-arizonans-demand-spacex-answer-data-center-concerns/",
+    "published_at": "2026-12-04T14:44:43+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "How AI Manipulations Could Reshape Legal Advocacy",
+    "summary": "ONLY AVAILABLE IN PAID PLANS",
+    "url": "https://www.law360.com/articles/2561492/how-ai-manipulations-could-reshape-legal-advocacy",
+    "published_at": "2026-12-04T14:44:37+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "XPeng’s Robotics and Robotaxi Ambitions Could Change What Its Stock Is Worth",
+    "summary": "Market Analysis by Jeffrey Neal Johnson covering: Xpeng Inc. Read Jeffrey Neal Johnson's Market Analysis on Investing.com",
+    "url": "https://www.investing.com/analysis/xpengs-robotics-and-robotaxi-ambitions-could-change-what-its-stock-is-worth-200692933",
+    "published_at": "2026-12-04T14:44:00+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "AI Stocks Slide as OpenAI Misses Internal Revenue Targets",
+    "summary": "Concerns over slowing growth at OpenAI triggered a sharp sell-off in artificial intelligence-related stocks on Friday, with semiconductor co...",
+    "url": "http://www.brandiconimage.com/2026/12/ai-stocks-slide-as-openai-misses.html",
+    "published_at": "2026-12-04T14:43:47+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "Why AI Should Complement, Not Replace, Enterprise Technology Stacks",
+    "summary": "There is a prevailing belief that artificial intelligence (AI) and agentic AI will fundamentally transform how businesses operate",
+    "url": "https://www.forbes.com/sites/peterbendorsamuel/2026/12/04/why-ai-should-complement-not-replace-enterprise-technology-stacks/",
+    "published_at": "2026-12-04T14:42:00+00:00",
+    "source": "newsdata"
+  },
+  {
+    "title": "Nvidia and other AI stocks drag down Wall Street, even as most US stocks rise",
+    "summary": "A weak report on the U.S. job market is keeping the rest of Wall Street unsettled.",
+    "url": "https://www.fortmorgantimes.com/2026/12/04/nvidia-ai-stocks-wall-street/",
+    "published_at": "2026-12-04T14:41:16+00:00",
+    "source": "newsdata"
+  }
+]
